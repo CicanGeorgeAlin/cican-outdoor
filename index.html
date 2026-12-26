@@ -101,7 +101,17 @@
       </div>
     </section>
   </main>
-  <section class="status">
+  <section class="campaign-gallery" aria-label="CICAN founder campaign gallery">
+  <div class="eyebrow">THE CAMPAIGN</div><h2>One founder. One big outdoor idea.</h2>
+  <p>Explore the visual direction behind CICAN. These are concept illustrations, not photographs of a finished or tested product.</p>
+  <div class="gallery-grid">
+    <button class="gallery-image" type="button"><img src="assets/file_0000000033b891f482c53c19d87f6a5e.png" alt="CICAN outdoor concept campaign visual" loading="lazy"></button>
+    <button class="gallery-image" type="button"><img src="assets/file_00000000d0dc9243aca4e1beed1a5637.png" alt="CICAN founder-led outdoor concept campaign visual" loading="lazy"></button>
+    <button class="gallery-image" type="button"><img src="assets/file_00000000f05091f4bf393f2a66032263.png" alt="CICAN founder-led outdoor concept campaign visual" loading="lazy"></button>
+  </div>
+  <p class="gallery-note">Concept visuals only. No performance, weather-protection, insulation or durability claims have been validated.</p>
+</section>
+<section class="status">
     <span class="eyebrow">DEVELOPMENT STATUS</span>
     <h2>Concept documented. Research comes next.</h2>
     <p>CICAN is an independent personal product-development project. Engineering, prototyping, safety assessment and performance validation remain ahead. No finished product is currently offered for sale.</p>
@@ -137,6 +147,7 @@
         if (previousFocus) previousFocus.focus();
       }
       openButton.addEventListener('click', openViewer);
+      document.querySelectorAll('.gallery-image').forEach(button => button.addEventListener('click', () => { previousFocus = document.activeElement; const img = button.querySelector('img'); expanded.src = img.src; expanded.alt = img.alt; viewer.classList.add('open'); document.body.style.overflow = 'hidden'; closeButton.focus(); }));
       document.querySelectorAll('.gallery-image').forEach(button => button.addEventListener('click', () => {
         previousFocus = document.activeElement;
         const img = button.querySelector('img');
