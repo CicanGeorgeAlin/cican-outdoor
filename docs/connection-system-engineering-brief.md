@@ -3,13 +3,13 @@
 **Status:** Concept-level engineering brief for discussion with a technical textile engineer.  
 **Not:** A production pattern, tested specification, waterproof claim or certification.
 
+> **V1 scope clarification:** The current first-product decision is one complete integrated three-season suit. A detachable-sleeve/vest mode is deferred and is not part of the V1 transformation prototype. The current V1 transformation flow is documented in [cican-v1-transformation-map.md](cican-v1-transformation-map.md). The sleeve interface below is retained only as a future concept and must not expand V1 scope.
+
 ## 1. Design objective
 
 Create a small family of repeatable, protected interfaces that let the core jacket become a vest and connect to one integrated lower sleeping module. The interfaces must not create obvious water-entry paths, uncomfortable hard edges, major thermal bridges or difficult escape conditions.
 
-The first prototype should prove two transformations only:
-1. Jacket ↔ vest (detachable sleeves).
-2. Jacket ↔ insulated lower module (wearable upper body ↔ full-length sleeping system).
+The first V1 transformation prototype should prove the complete suit-to-sleeping-enclosure transition and the return to wearable jacket-and-trouser mode. Jacket-to-vest conversion is deferred.
 
 Blanket, poncho and other modes remain later experiments until the core interfaces work.
 
