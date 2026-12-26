@@ -23,6 +23,8 @@ All current concept visuals are stored in `assets/` and used in the presentation
 - `cican-product-views.webp` — product views and modular component exploration.
 - `cican-design-overview.webp` — wider concept overview board.
 - `cican-system.svg` — modular architecture schematic.
+- `cican-modular-platform.svg` — one-base platform and interchangeable thermal module diagram.
+- `cican-expandable-fit.svg` — approved Option A + B expandable jacket fit concept.
 - `cican-colour-palette.svg` — three-colour brand palette.
 - `favicon.svg` — website icon.
 
@@ -31,6 +33,10 @@ Visuals are design explorations. They are not photographs of a finished product,
 ## Project status
 
 This repository documents a concept and product-development direction. It is not a finished product, tested prototype, certified item, confirmed manufacturing arrangement or proven market opportunity.
+
+## Approved proposed architecture
+
+One base platform with a jacket, detachable sleeves, universal utility belt, lower sleeping module and shared connection interfaces. The outer jacket is planned to accommodate the thickest intended liner, with concealed expansion zones and adjustable fit (Option A + B). Customers can add Summer, All-Season or specialist Expedition thermal modules and compatible accessories separately. See `docs/modular-platform-design-masterplan.md` for the engineering brief.
 
 ## Initial architecture
 
@@ -53,7 +59,7 @@ This repository documents a concept and product-development direction. It is not
 
 ## Website
 
-The responsive presentation website is `index.html`. Enable GitHub Pages from **Settings → Pages → Deploy from a branch → main → / (root)**.
+The responsive landing page is `index.html`. The dedicated visual product design page is `design.html`. Enable GitHub Pages from **Settings → Pages → Deploy from a branch → main → / (root)**.
 
 ## Founder
 
