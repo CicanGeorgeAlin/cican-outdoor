@@ -10,18 +10,18 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta name="description" content="CICAN is an early-stage wearable outdoor shelter concept by CICAN GEORGE ALIN. Concept only; engineering, prototyping and testing remain ahead.">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="CICAN">
-  <meta property="og:title" content="CICAN — Wearable Shelter System">
+  <meta property="og:site_name" content="CICAN OUTDOOR">
+  <meta property="og:title" content="CICAN OUTDOOR — WEAR. SLEEP. MOVE.">
   <meta property="og:description" content="WEAR. SLEEP. MOVE. An early-stage outdoor clothing concept exploring a sheltered resting mode.">
   <meta property="og:url" content="https://cicangeorgealin.github.io/cican-outdoor/">
-  <meta property="og:image" content="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_000000005ac091f499ec9344ae546454.png">
-  <meta property="og:image:alt" content="Concept illustration for the CICAN Wearable Shelter System">
+  <meta property="og:image" content="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/assets/file_00000000799c91f4b2b9809e910775ee.png">
+  <meta property="og:image:alt" content="Founder-led CICAN OUTDOOR wearable shelter concept campaign">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CICAN — Wearable Shelter System">
+  <meta name="twitter:title" content="CICAN OUTDOOR — WEAR. SLEEP. MOVE.">
   <meta name="twitter:description" content="WEAR. SLEEP. MOVE. An early-stage outdoor clothing concept. Engineering and testing remain ahead.">
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_000000005ac091f499ec9344ae546454.png">
-  <meta name="twitter:image:alt" content="Concept illustration for the CICAN Wearable Shelter System">
-  <title>CICAN — Wearable Shelter System</title>
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/assets/file_00000000799c91f4b2b9809e910775ee.png">
+  <meta name="twitter:image:alt" content="Founder-led CICAN OUTDOOR wearable shelter concept campaign">
+  <title>CICAN OUTDOOR — Wearable Shelter System</title>
   <style>
     :root{color-scheme:light;--ink:#172018;--olive:#71845a;--lime:#d5e66c;--muted:#667064;--line:#e7ebe3;--soft:#f6f8f3}
     *{box-sizing:border-box}
@@ -64,7 +64,16 @@
     .close{position:absolute;top:10px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:#111;font-size:28px;cursor:pointer}
     @media(max-width:600px){header{height:58px}.intro{margin:25px auto 19px}main{padding:0 9px}.stages{gap:6px}.stage{padding:12px 5px}.stage strong{font-size:9px}.stage span{font-size:10px}.status{padding:23px 15px}.image-button{border-radius:5px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  </style>
+  .campaign-gallery{width:min(1050px,calc(100% - 36px));margin:54px auto 0;text-align:center}
+.campaign-gallery h2{margin:8px 0;font-size:clamp(23px,3vw,32px);letter-spacing:-.03em}
+.campaign-gallery>p{max-width:680px;margin:0 auto;color:var(--muted);font-size:14px;line-height:1.7}
+.gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:24px auto}
+.gallery-image{display:block;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--soft);cursor:zoom-in}
+.gallery-image img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain}
+.gallery-image:last-child{grid-column:1/-1}
+.gallery-note{font-size:11px!important}
+@media(max-width:600px){.gallery-grid{gap:8px}.gallery-image{border-radius:5px}}
+</style>
 </head>
 <body>
   <header><div class="brand">CICAN<small>GEORGE ALIN</small></div></header>
@@ -77,7 +86,7 @@
   <main>
     <section class="hero" aria-label="CICAN concept overview">
       <button class="image-button" id="open-image" type="button" aria-label="Enlarge the CICAN concept illustration">
-        <img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_000000005ac091f499ec9344ae546454.png" alt="Concept illustration for the CICAN Wearable Shelter System" fetchpriority="high" decoding="async">
+        <img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/assets/file_00000000799c91f4b2b9809e910775ee.png" alt="Founder-led CICAN OUTDOOR wearable shelter concept campaign" fetchpriority="high" decoding="async">
         <span class="zoom" aria-hidden="true">⤢</span>
       </button>
       <div class="stages" aria-label="Concept stages">
@@ -105,7 +114,7 @@
   <footer><strong>CICAN GEORGE ALIN</strong>© 2026 CICAN GEORGE ALIN. All rights reserved.<br>Concept-stage project presentation. Illustrations are not photographs of a prototype. No product is currently offered for sale.</footer>
   <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Expanded concept illustration">
     <button class="close" id="close-viewer" type="button" aria-label="Close enlarged image">×</button>
-    <img id="expanded-image" alt="Concept illustration for the CICAN Wearable Shelter System">
+    <img id="expanded-image" alt="Founder-led CICAN OUTDOOR wearable shelter concept campaign">
   </div>
   <script>
     (() => {
@@ -128,6 +137,12 @@
         if (previousFocus) previousFocus.focus();
       }
       openButton.addEventListener('click', openViewer);
+      document.querySelectorAll('.gallery-image').forEach(button => button.addEventListener('click', () => {
+        previousFocus = document.activeElement;
+        const img = button.querySelector('img');
+        expanded.src = img.src; expanded.alt = img.alt;
+        viewer.classList.add('open'); document.body.style.overflow = 'hidden'; closeButton.focus();
+      }));
       closeButton.addEventListener('click', closeViewer);
       viewer.addEventListener('click', event => {
         if (event.target === viewer) closeViewer();
