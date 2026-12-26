@@ -4,117 +4,78 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Explore the CICAN modular outdoor system by Cican George Alin. One adaptable base, interchangeable thermal layers and useful accessories.">
-<title>CICAN — Product Design</title>
+<meta name="description" content="CICAN Wearable Shelter System: a modular outdoor suit designed to transform into an integrated sleeping shelter, with interchangeable thermal layers and an inflatable ground-cushion concept.">
+<meta property="og:title" content="CICAN — Wearable Shelter System">
+<meta property="og:description" content="Wear your shelter. Transform when you need it.">
+<meta property="og:image" content="https://cicangeorgealin.github.io/cican-outdoor/assets/cican-product-views.webp">
+<title>CICAN — Wearable Shelter System</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <style>
-:root{--ink:#172018;--muted:#687267;--line:#e7eae4;--paper:#fff;--soft:#f4f6f1;--olive:#71845a;--lime:#d5e66c}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif}
-a{color:inherit}
-.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
-header{height:64px;position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav{height:100%;display:flex;align-items:center;justify-content:space-between}
-.brand{text-decoration:none;font-size:.8rem;font-weight:900;letter-spacing:.14em}
-.brand span{display:block;color:var(--muted);font-size:.55rem;letter-spacing:.16em;font-weight:600;margin-top:3px}
-.navlinks{display:flex;gap:20px;font-size:.75rem;color:var(--muted)}
-.navlinks a{text-decoration:none}
-.hero{padding:42px 0 25px}
-.kicker{font-size:.65rem;letter-spacing:.19em;text-transform:uppercase;font-weight:800;color:var(--olive)}
-h1{font-size:clamp(3rem,9vw,6.6rem);line-height:.88;letter-spacing:-.085em;margin:12px 0 15px}
-.intro{max-width:560px;color:var(--muted);font-size:1rem;margin:0 0 24px}
-.hero-visual{width:100%;display:block;background:var(--soft);border:1px solid var(--line)}
-.caption{font-size:.68rem;color:var(--muted);margin:9px 2px 0}
-.quick{display:flex;gap:10px;flex-wrap:wrap;border-block:1px solid var(--line);padding:15px 0;margin-top:25px}
-.quick span{font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);padding-right:14px;border-right:1px solid var(--line)}
-.quick span:last-child{border:0}
-section{padding:55px 0;border-bottom:1px solid var(--line)}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:20px}
-.section-head h2{font-size:clamp(2.2rem,6vw,4rem);line-height:.92;letter-spacing:-.075em;margin:7px 0 0}
-.section-head p{max-width:360px;color:var(--muted);font-size:.85rem;margin:0}
-.image-panel{width:100%;display:block;background:var(--soft);border:1px solid var(--line)}
-.feature{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.feature img{width:100%;display:block;background:var(--soft);border:1px solid var(--line)}
-.feature h3{font-size:clamp(1.7rem,4vw,2.7rem);line-height:.98;letter-spacing:-.06em;margin:8px 0 12px}
-.feature p{font-size:.88rem;color:var(--muted);max-width:460px}
-.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.module{border:1px solid var(--line);min-width:0}
-.module img{width:100%;display:block;background:var(--soft);aspect-ratio:4/3;object-fit:cover}
-.module div{padding:14px}
-.module small{color:var(--olive);font-weight:800;letter-spacing:.13em;font-size:.6rem}
-.module h3{font-size:1.05rem;margin:5px 0}
-.module p{font-size:.76rem;color:var(--muted);margin:0}
-.banner{background:var(--ink);color:#fff;padding:26px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.banner h2{font-size:clamp(2rem,5vw,3.8rem);line-height:.9;letter-spacing:-.07em;margin:8px 0}
-.banner p{color:#c6cec1;font-size:.82rem;max-width:440px;margin:0}
-.button{display:inline-block;background:var(--lime);color:var(--ink);padding:13px 17px;text-decoration:none;font-size:.7rem;font-weight:900;white-space:nowrap}
-footer{padding:22px 0 32px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.68rem}
-footer b{color:var(--ink);letter-spacing:.12em}
-@media(max-width:680px){
- .wrap{width:calc(100% - 28px)}
- .navlinks{gap:12px;font-size:.68rem}
- .navlinks a:nth-child(2){display:none}
- .hero{padding:27px 0 20px}
- h1{font-size:clamp(3rem,15vw,4.7rem)}
- .intro{font-size:.9rem;margin-bottom:18px}
- section{padding:42px 0}
- .section-head{display:block;margin-bottom:15px}
- .section-head p{margin-top:11px}
- .feature{grid-template-columns:1fr;gap:15px}
- .feature h3{font-size:2rem}
- .modules{grid-template-columns:1fr;gap:13px}
- .module img{aspect-ratio:16/10;object-fit:contain}
- .module div{padding:12px 14px}
- .module h3{font-size:1rem}
- .module p{font-size:.78rem}
- .banner{display:block;padding:23px}
- .banner .button{display:block;text-align:center;margin-top:17px}
- .quick{gap:8px}
- .quick span{font-size:.57rem;padding-right:9px}
- footer{display:block}
- footer span{display:block;margin-top:6px}
-}
-</style>
-</head>
+:root{--ink:#172018;--muted:#687267;--line:#e6eae3;--paper:#fff;--soft:#f4f6f1;--olive:#71845a;--lime:#d5e66c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif}a{color:inherit}.wrap{width:min(1060px,calc(100% - 34px));margin:auto}
+header{height:64px;position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{text-decoration:none;font-size:.8rem;font-weight:900;letter-spacing:.14em}.brand small{display:block;color:var(--muted);font-size:.55rem;letter-spacing:.16em;margin-top:3px}.navlinks{display:flex;gap:18px;font-size:.73rem;color:var(--muted)}.navlinks a{text-decoration:none}
+.hero{padding:42px 0 28px}.kicker{font-size:.64rem;letter-spacing:.19em;text-transform:uppercase;font-weight:850;color:var(--olive)}h1{font-size:clamp(3.2rem,10vw,6.8rem);line-height:.86;letter-spacing:-.085em;margin:12px 0 18px}.intro{max-width:620px;color:var(--muted);font-size:1rem;margin:0 0 22px}.hero img,.wide{width:100%;display:block;background:var(--soft);border:1px solid var(--line)}.caption{font-size:.68rem;color:var(--muted);margin:9px 2px 0}.quick{display:flex;gap:10px;flex-wrap:wrap;border-block:1px solid var(--line);padding:14px 0;margin-top:24px}.quick span{font-size:.62rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);padding-right:12px;border-right:1px solid var(--line)}.quick span:last-child{border:0}
+section{padding:52px 0;border-bottom:1px solid var(--line)}.head{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:20px}.head h2{font-size:clamp(2.2rem,6vw,4rem);line-height:.92;letter-spacing:-.075em;margin:7px 0 0}.head p{max-width:390px;color:var(--muted);font-size:.84rem;margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.step{border:1px solid var(--line);padding:16px;background:#fff}.step b{font-size:.62rem;letter-spacing:.13em;color:var(--olive)}.step h3{font-size:1.05rem;margin:7px 0}.step p{font-size:.76rem;color:var(--muted);margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.split img{width:100%;display:block;background:var(--soft);border:1px solid var(--line)}.split h3{font-size:clamp(1.7rem,4vw,2.6rem);line-height:.98;letter-spacing:-.06em;margin:8px 0 12px}.split p{font-size:.85rem;color:var(--muted)}
+.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.module{border:1px solid var(--line);padding:17px}.module small{color:var(--olive);font-size:.62rem;font-weight:850;letter-spacing:.13em}.module h3{margin:6px 0;font-size:1.05rem}.module p{margin:0;color:var(--muted);font-size:.77rem}
+.note{background:var(--soft);padding:20px;margin-top:18px}.note strong{display:block;margin-bottom:5px}.note p{margin:0;color:var(--muted);font-size:.8rem}
+.banner{background:var(--ink);color:#fff;padding:26px;display:flex;align-items:center;justify-content:space-between;gap:18px}.banner h2{font-size:clamp(2rem,5vw,3.7rem);line-height:.9;letter-spacing:-.07em;margin:8px 0}.banner p{color:#c6cec1;font-size:.82rem;max-width:460px;margin:0}.button{display:inline-block;background:var(--lime);color:var(--ink);padding:13px 17px;text-decoration:none;font-size:.7rem;font-weight:900;white-space:nowrap}
+footer{padding:22px 0 32px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.68rem}footer b{color:var(--ink);letter-spacing:.12em}
+@media(max-width:680px){.wrap{width:calc(100% - 28px)}.navlinks{gap:11px;font-size:.66rem}.navlinks a:nth-child(2){display:none}.hero{padding:27px 0 20px}h1{font-size:clamp(3rem,15vw,4.7rem)}.intro{font-size:.9rem}.quick{gap:8px}.quick span{font-size:.55rem;padding-right:8px}section{padding:40px 0}.head{display:block}.head p{margin-top:11px}.steps{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:14px}.modules{grid-template-columns:1fr}.module{padding:14px}.banner{display:block;padding:22px}.banner .button{display:block;text-align:center;margin-top:17px}footer{display:block}footer span{display:block;margin-top:6px}}
+</style></head>
 <body>
-<header><div class="wrap"><nav><a class="brand" href="index.html">CICAN GEORGE ALIN<span>OUTDOOR SYSTEMS</span></a><div class="navlinks"><a href="index.html">Overview</a><a href="#system">The system</a><a href="#layers">Thermal layers</a></div></nav></div></header>
+<header><div class="wrap"><nav><a class="brand" href="index.html">CICAN GEORGE ALIN<small>WEARABLE SHELTER SYSTEM</small></a><div class="navlinks"><a href="index.html">Overview</a><a href="#transform">Transformation</a><a href="#modules">Modules</a><a href="#engineering">Engineering</a></div></nav></div></header>
 <main>
 <div class="wrap hero">
- <div class="kicker">The product · design direction</div>
- <h1>ONE SYSTEM.<br>MORE FREEDOM.</h1>
- <p class="intro">A modular outdoor system designed to adapt. Start with one base, then add the warmth and equipment you need.</p>
- <img class="hero-visual" src="assets/cican-product-views.webp" alt="CICAN modular outdoor product concept">
- <p class="caption">Early concept visual — final construction and performance are still being developed.</p>
- <div class="quick"><span>One base</span><span>Detachable parts</span><span>Interchangeable warmth</span><span>Optional accessories</span></div>
+ <div class="kicker">The product · approved concept direction</div>
+ <h1>WEAR YOUR<br>SHELTER.</h1>
+ <p class="intro">A modular outdoor suit designed to transform around the wearer: from jacket and trousers into an integrated insulated sleeping shelter, then back into wearable clothing.</p>
+ <img src="assets/cican-product-views.webp" alt="Early CICAN modular outdoor system concept illustration">
+ <p class="caption">Early visual concept. The final garment geometry, connections and performance require physical development and testing.</p>
+ <div class="quick"><span>Wear mode</span><span>Transform mode</span><span>Sleep mode</span><span>Return to wear</span></div>
 </div>
-<section id="system"><div class="wrap">
- <div class="section-head"><div><div class="kicker">01 / The platform</div><h2>One connected system.</h2></div><p>Jacket, sleeves, utility belt and lower sleeping module are designed as one compatible platform.</p></div>
- <img class="image-panel" src="assets/cican-modular-platform.svg" alt="CICAN modular platform showing its connected components">
- <p class="caption">Concept architecture — connection details require prototype testing.</p>
-</div></section>
-<section><div class="wrap feature">
- <img src="assets/cican-expandable-fit.svg" alt="CICAN adjustable jacket and interchangeable liner fit concept">
- <div><div class="kicker">02 / Adjustable fit</div><h3>One jacket. Different layers.</h3><p>The outer jacket is planned to accommodate the thickest intended liner, with concealed expansion zones to refine the fit when lighter liners are used.</p></div>
-</div></section>
-<section id="layers"><div class="wrap">
- <div class="section-head"><div><div class="kicker">03 / Thermal modules</div><h2>Choose your warmth.</h2></div><p>Keep the base system. Change the thermal layer to suit the journey.</p></div>
- <div class="modules">
-  <article class="module"><img src="assets/cican-product-views.webp" alt="Summer thermal module concept"><div><small>01 — LIGHT</small><h3>Summer</h3><p>Low-bulk layer for milder conditions.</p></div></article>
-  <article class="module"><img src="assets/cican-design-overview.webp" alt="All-season thermal module concept"><div><small>02 — EVERYDAY</small><h3>All-Season</h3><p>Versatile insulation for changing conditions.</p></div></article>
-  <article class="module"><img src="assets/cican-product-views.webp" alt="Expedition thermal module concept"><div><small>03 — SPECIALIST</small><h3>Expedition</h3><p>High-loft concept requiring specialist validation.</p></div></article>
+<section id="transform"><div class="wrap">
+ <div class="head"><div><div class="kicker">01 / The defining transformation</div><h2>One suit. Two modes.</h2></div><p>The central challenge is making jacket, trousers and sleeping enclosure work as one coordinated system.</p></div>
+ <div class="steps">
+  <article class="step"><b>01 — WEAR</b><h3>Move freely</h3><p>Wear the complete suit for walking, climbing, sitting and outdoor activity.</p></article>
+  <article class="step"><b>02 — CONVERT</b><h3>Stay covered</h3><p>Sit or kneel. Operate the planned zipper sequence while protected panels reconnect around you.</p></article>
+  <article class="step"><b>03 — SHELTER</b><h3>Rest in place</h3><p>Upper body and leg panels form an insulated enclosure with hood, foot area and controlled ventilation.</p></article>
+  <article class="step"><b>04 — RETURN</b><h3>Stand and go</h3><p>Reverse the sequence, close the trousers and jacket, secure the belt and continue.</p></article>
  </div>
- <p class="caption">Thermal categories only. No certified temperature or expedition-performance claims are made.</p>
+ <p class="caption">Continuous rain protection during conversion is a design target, not a verified performance claim.</p>
 </div></section>
-<section><div class="wrap feature">
- <img src="assets/cican-system.svg" alt="CICAN utility belt and modular connection concept">
- <div><div class="kicker">04 / Useful additions</div><h3>Add what matters to you.</h3><p>A shared utility belt, removable pouches, ground insulation and a practical carry system can extend the platform. Accessories remain optional.</p></div>
+<section><div class="wrap split">
+ <img src="assets/cican-modular-platform.svg" alt="CICAN modular platform concept architecture">
+ <div><div class="kicker">02 / Modular architecture</div><h3>Every component has a role.</h3><p>Jacket, detachable sleeves, trousers, utility belt, sleeping enclosure, thermal liners and accessories share a planned connection logic. Individual parts should be replaceable and repairable rather than forcing replacement of the entire system.</p><p>The utility belt carries removable pouches, but those pouches can be repositioned or removed before sleeping to avoid pressure points.</p></div>
+</div></section>
+<section><div class="wrap split">
+ <img src="assets/cican-expandable-fit.svg" alt="CICAN adjustable fit and liner volume concept">
+ <div><div class="kicker">03 / Fit and movement</div><h3>Built to move before it rests.</h3><p>Articulated knees and elbows, adjustable fit and carefully placed conversion openings should preserve walking, climbing, kneeling and sitting comfort. The outer pattern must accommodate the thickest planned liner without compressing its insulation.</p><p>All sizes and liner combinations require physical fit tests before the pattern is approved.</p></div>
+</div></section>
+<section id="modules"><div class="wrap">
+ <div class="head"><div><div class="kicker">04 / Interchangeable modules</div><h2>One base. Choose your setup.</h2></div><p>Keep the platform and select compatible thermal and utility modules for the conditions and activity.</p></div>
+ <div class="modules">
+  <article class="module"><small>THERMAL 01</small><h3>Summer</h3><p>Low-bulk insulation or shell-only use for milder conditions.</p></article>
+  <article class="module"><small>THERMAL 02</small><h3>All-Season</h3><p>Medium insulation intended as the versatile everyday option.</p></article>
+  <article class="module"><small>THERMAL 03</small><h3>Expedition</h3><p>Specialist high-loft configuration requiring dedicated validation.</p></article>
+ </div>
+ <div class="note"><strong>CICAN INFLATE — ground cushion concept</strong><p>A detachable, low-profile inflatable air-chamber layer beneath the sleeping system, combined with a waterproof groundsheet and separate thermal insulation. Inflation, pressure, puncture resistance and thermal performance must be tested. A thin air layer alone is not a substitute for a properly insulated sleeping mat.</p></div>
+ <div class="note"><strong>CICAN RELIEF MODULE — research concept</strong><p>A removable, hygienic in-shelter urination solution is being investigated. Leak containment, cleaning, user fit and safe operation must be proven before it becomes a product feature.</p></div>
+</div></section>
+<section id="engineering"><div class="wrap">
+ <div class="head"><div><div class="kicker">05 / Engineering priorities</div><h2>Comfort is not enough. It must work.</h2></div><p>Safety, weather protection, repairability and ease of use are part of the design — not afterthoughts.</p></div>
+ <div class="modules">
+  <article class="module"><small>WEATHER</small><h3>Protected connections</h3><p>Storm flaps, covered zippers, drainage and continuous coverage through conversion.</p></article>
+  <article class="module"><small>SAFETY</small><h3>Fast exit and ventilation</h3><p>Reachable emergency release, adjustable airflow and condensation management.</p></article>
+  <article class="module"><small>REPAIR</small><h3>Replaceable components</h3><p>Serviceable valves, zippers, sleeves, liners, pouches and high-wear panels.</p></article>
+ </div>
+ <p class="caption">No certified temperature rating, all-weather waterproof claim or extreme-expedition suitability is claimed at this development stage.</p>
 </div></section>
 <section><div class="wrap banner">
- <div><div class="kicker" style="color:#d5e66c">CICAN · In development</div><h2>Designed to adapt.</h2><p>One base system. Interchangeable thermal modules. More freedom outdoors.</p></div>
+ <div><div class="kicker" style="color:#d5e66c">CICAN · In development</div><h2>ONE SYSTEM.<br>MORE FREEDOM.</h2><p>Wear your shelter. Transform when you need it. Return to your journey when you're ready.</p></div>
  <a class="button" href="https://github.com/CicanGeorgeAlin/cican-outdoor">VIEW PROJECT</a>
 </div></section>
 </main>
 <footer class="wrap"><b>CICAN GEORGE ALIN</b><span>Product concept · Dublin, Ireland</span></footer>
-</body>
-</html>
+</body></html>
