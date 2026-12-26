@@ -2,7 +2,7 @@
 
 **ONE SYSTEM. MORE FREEDOM.**
 
-CICAN is an early-stage concept for a **Wearable Shelter System**: a modular outdoor suit designed to transform around the wearer from jacket-and-trousers mode into an integrated insulated sleeping enclosure, then back into wearable clothing.
+CICAN is an early-stage concept for a **Wearable Shelter System**: one complete integrated outdoor suit designed to transform around the wearer from jacket-and-trousers mode into an insulated sleeping enclosure, then back into wearable clothing. V1 is not a customer-configurable modular product platform; component names describe parts of the integrated system.
 
 The defining goal is to make the transition from moving to resting possible without removing the clothes worn underneath or needing to retrieve a separate sleeping bag. Continuous rain protection during conversion is a design target that must be proven through prototypes and testing.
 
@@ -16,12 +16,13 @@ Core colours: Deep Forest `#111A15`, Field Olive `#71845A`, Signal Lime `#D5E66C
 
 ## V1 product direction — complete product first
 
-- **Jacket module:** hooded, articulated, weather-facing upper-body system.
-- **Trouser modules:** wearable insulated legs that unzip and reconfigure into sleeping enclosure panels.
+- **Convertible jacket and trousers:** coordinated wearable garment sections that reconfigure into the sleeping enclosure.
 - **Utility belt:** modular connection and pouch interface, removable/repositionable for sleep comfort.
-- **Sleeping enclosure:** jacket and trouser components connect into one insulated cocoon with hood and foot area.
+- **Sleeping enclosure:** jacket and trouser sections connect into one insulated cocoon with hood and shaped dual-mode footbox.
+- **Dual-mode footbox:** enclosed sleeping mode plus two independent boot-access openings for a transition; the enclosure must be fully released before walking.
 - **Integrated three-season insulation:** one complete V1 configuration; other thermal options are future research only.
 - **CICAN CONNECT:** protected, repairable connection architecture.
+- **Ventilation and safe exit:** planned head-area access, moisture management and emergency release, all requiring prototype validation.
 - **CICAN INFLATE:** proposed low-profile inflatable ground-cushion module.
 - **CICAN RELIEF:** optional accessory research concept, outside the core transformation prototype.
 - **CICAN LIFESEED:** standard integrated, removable end-of-life memorial seed capsule, subject to ecological and burial-process validation.
