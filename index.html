@@ -2,37 +2,45 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="CICAN — The Wearable Shelter System. Explore the complete product concept through images.">
+<meta name="description" content="CICAN — The Wearable Shelter System. Wear, sleep and move in one modular outdoor concept.">
 <meta property="og:title" content="CICAN — The Wearable Shelter System">
-<meta property="og:description" content="Wear. Sleep. Move. One system. More freedom.">
+<meta property="og:description" content="One system. More freedom. Explore the CICAN concept.">
 <meta property="og:image" content="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000d384924395ac70bdbd4b9aa8.png">
 <title>CICAN — The Wearable Shelter System</title>
 <style>
-*{box-sizing:border-box}html{background:#fff;scroll-behavior:smooth}body{margin:0;color:#101510;background:#fff;font-family:Arial,Helvetica,sans-serif}
-header{height:58px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #eceee8;background:#fff}
-.brand{font-weight:950;letter-spacing:.18em;font-size:15px;text-align:center}.brand small{display:block;font-size:8px;letter-spacing:.42em;margin-top:3px;color:#66705f}
-main{width:min(1800px,100%);margin:0 auto;padding:10px}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.tile{position:relative;display:block;width:100%;padding:0;border:0;background:#f7f8f5;cursor:zoom-in;overflow:hidden;line-height:0}
+:root{--ink:#121711;--olive:#526b31;--lime:#c8df43;--muted:#697064;--line:#e8ebe4}
+*{box-sizing:border-box}html{background:#fff;scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff;font-family:Arial,Helvetica,sans-serif}
+header{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;background:#fff}
+.brand{text-align:center;font-size:18px;font-weight:950;letter-spacing:.2em}.brand small{display:block;font-size:9px;letter-spacing:.34em;color:var(--muted);margin-top:4px;font-weight:700}
+.intro{width:min(1120px,calc(100% - 32px));margin:28px auto 20px;text-align:center}
+.kicker{font-size:10px;letter-spacing:.24em;font-weight:900;color:var(--olive);text-transform:uppercase}
+h1{font-size:clamp(28px,5vw,54px);line-height:1.02;letter-spacing:-.055em;margin:9px 0 8px;font-weight:950}
+.intro p{font-size:14px;line-height:1.6;color:var(--muted);max-width:620px;margin:0 auto}
+.gallery{width:min(1440px,100%);margin:0 auto;padding:0 12px 24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tile{position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);background:#f8f9f6;cursor:zoom-in;overflow:hidden;line-height:0;border-radius:4px}
 .tile img{display:block;width:100%;height:auto;object-fit:contain}
-.zoom{position:absolute;right:12px;bottom:12px;width:38px;height:38px;border-radius:50%;background:#101510dd;color:white;display:grid;place-items:center;font-size:23px;line-height:1;opacity:.9}
-.tile:focus-visible{outline:3px solid #71845a;outline-offset:3px}
-.viewer{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.96);display:none;align-items:center;justify-content:center;padding:56px 10px 12px}
+.tile.featured{grid-column:1/-1}
+.zoom{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:#101510e8;color:#fff;display:grid;place-items:center;font-size:24px;line-height:1}
+.tile:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
+footer{border-top:1px solid var(--line);padding:22px 16px 28px;text-align:center;color:var(--muted);font-size:11px;line-height:1.7}
+footer strong{display:block;color:var(--ink);letter-spacing:.16em;font-size:12px;margin-bottom:5px}
+.viewer{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.97);display:none;align-items:center;justify-content:center;padding:58px 12px 38px}
 .viewer.open{display:flex}.viewer img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
-.close,.prev,.next{position:absolute;z-index:2;border:0;border-radius:50%;width:44px;height:44px;background:#ffffffed;color:#111;font-size:28px;display:grid;place-items:center;cursor:pointer}
+.close,.prev,.next{position:absolute;z-index:2;border:0;border-radius:50%;width:44px;height:44px;background:#fff;color:#111;font-size:28px;display:grid;place-items:center;cursor:pointer}
 .close{right:12px;top:10px}.prev{left:10px;top:50%;transform:translateY(-50%)}.next{right:10px;top:50%;transform:translateY(-50%)}
-.counter{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:.15em}
-@media(max-width:700px){header{height:48px}.gallery{grid-template-columns:1fr;gap:8px}main{padding:6px}.zoom{width:34px;height:34px;right:8px;bottom:8px}.viewer{padding:55px 4px 38px}.prev{left:5px}.next{right:5px}}
+.counter{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:.15em}
+@media(max-width:700px){header{height:58px}.intro{margin:22px auto 16px}.intro p{font-size:13px}.gallery{grid-template-columns:1fr;gap:10px;padding:0 8px 18px}.tile.featured{grid-column:auto}.zoom{width:36px;height:36px;right:8px;bottom:8px}.viewer{padding:58px 4px 38px}.prev{left:4px}.next{right:4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
-<body><header><div class="brand">CICAN<small>GEORGE ALIN · WEARABLE SHELTER SYSTEM</small></div></header>
-<main><section class="gallery" aria-label="CICAN product images"><button class="tile" type="button" data-i="0" aria-label="Enlarge THE WEARABLE SHELTER SYSTEM"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000d384924395ac70bdbd4b9aa8.png" alt="CICAN wearable shelter system — wear, convert, sleep, inflatable ground layer and modular accessories" fetchpriority="high" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
-<button class="tile" type="button" data-i="1" aria-label="Enlarge THE MODULAR OUTDOOR PLATFORM"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000f44491f4988aa70f604528e9.png" alt="CICAN modular jacket, trousers, belt, sleeping conversion, thermal liners and accessories" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
-<button class="tile" type="button" data-i="2" aria-label="Enlarge CICAN RELIEF"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000520491f4b49ec9d70e8d33f8.png" alt="CICAN Relief optional comfort accessory with men's and women's options" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
-<button class="tile" type="button" data-i="3" aria-label="Enlarge CICAN RELIEF — MEN & WOMEN"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_0000000092ec91f496fb2aae1c7ae942.png" alt="CICAN Relief accessory kit and men's and women's portable options" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
-<button class="tile" type="button" data-i="4" aria-label="Enlarge THE MODULAR SYSTEM — COMPONENTS"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000f06491f4b59a3249399ff47f.png" alt="CICAN modular jacket, thermal inserts, trousers, utility belt, sleeping form and inflatable ground layer" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
-<button class="tile" type="button" data-i="5" aria-label="Enlarge PRODUCT DESIGN OVERVIEW"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/assets/cican-design-overview.webp" alt="CICAN product design overview concept" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
-</section></main>
+<body>
+<header><div class="brand">CICAN<small>GEORGE ALIN</small></div></header>
+<section class="intro"><div class="kicker">Wear · Sleep · Move</div><h1>THE WEARABLE SHELTER SYSTEM</h1><p>One adaptable outdoor system designed to move with you — from everyday wear to a protected place to rest. Explore the concept through the images.</p></section>
+<main class="gallery" aria-label="CICAN product image gallery"><button class="tile featured" type="button" data-i="0" aria-label="Enlarge THE WEARABLE SHELTER SYSTEM"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000d384924395ac70bdbd4b9aa8.png" alt="CICAN wearable shelter system — wearable suit converting into a full-body sleeping shelter" fetchpriority="high" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
+<button class="tile " type="button" data-i="1" aria-label="Enlarge THE MODULAR PLATFORM"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000f44491f4988aa70f604528e9.png" alt="CICAN modular outdoor platform — jacket, trousers, belt, thermal modules and sleeping configuration" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
+<button class="tile " type="button" data-i="2" aria-label="Enlarge CICAN RELIEF"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000520491f4b49ec9d70e8d33f8.png" alt="CICAN Relief optional comfort accessory with men's and women's options" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
+<button class="tile " type="button" data-i="3" aria-label="Enlarge RELIEF — ACCESSORY DETAILS"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_0000000092ec91f496fb2aae1c7ae942.png" alt="CICAN Relief accessory pouch and portable men's and women's options" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
+<button class="tile " type="button" data-i="4" aria-label="Enlarge THE MODULAR COMPONENTS"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000f06491f4b59a3249399ff47f.png" alt="CICAN modular suit components, trousers, utility belt, sleeping extension and ground layer" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button></main>
+<footer><strong>CICAN GEORGE ALIN</strong>© 2026 CICAN GEORGE ALIN. All rights reserved.<br>Original project concept, visual presentation and website content. Product images are concept illustrations; final design, construction and performance remain under development.</footer>
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Expanded product image">
 <button class="close" id="close" aria-label="Close">×</button><button class="prev" id="prev" aria-label="Previous image">‹</button><img id="full" alt=""><button class="next" id="next" aria-label="Next image">›</button><div class="counter" id="counter"></div>
 </div>
