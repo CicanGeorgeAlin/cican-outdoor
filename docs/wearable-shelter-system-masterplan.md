@@ -80,35 +80,28 @@ Important engineering limits:
 - Puncture resistance, seam welds, valve durability, repairability and leakage must be validated.
 - Do not claim a particular R-value or suitability for sub-zero use without testing.
 
-## 6. CICAN RELIEF — optional unisex urination accessory
+## 6. CICAN RELIEF — optional accessory using market-available devices first
 
-CICAN RELIEF is an **optional accessory**, not a compulsory part of the base suit. It is designed around one shared collection platform with two interchangeable, user-specific interfaces:
+CICAN RELIEF remains an optional accessory, not part of the base suit. **Development strategy: integrate commercially available, independently manufactured urination products into a purpose-designed CICAN storage and access system before considering a proprietary medical/hygiene device.**
 
-### Men's interface
-- A soft, anatomically shaped external collection interface.
-- Flexible, kink-resistant hose routed through a protected channel.
-- Secure connection to the shared sealed collection container.
-- A non-return valve or equivalent flow-control design, subject to hygiene and safety testing.
+### Market-available reference devices
+- Women's reference: Uribag reusable portable female urinal. An Irish retailer lists it as suitable for lying, seated or standing use and offers nationwide delivery. This is a retailer's product description, not proof that it is safe or leak-free inside the CICAN sleeping enclosure. Other female urination funnels such as Shewee and Pibella are available, but standing-use funnels should not be assumed suitable for lying down.
+- Men's reference: commercially available portable male urinals and collection bottles with shaped inlets and secure caps. Select candidate models for fit, closure security, cleaning and lying/reclined use; do not assume all bottles are compatible with a hose or wearable connection.
+- Users choose the interface that suits them. CICAN does not manufacture, modify or make medical claims about third-party devices in the first prototype.
 
-### Women's interface
-- A soft, flexible, anatomically shaped external collection interface intended to form a comfortable seal across a range of body shapes.
-- A low-profile connection and flexible hose routed through the same protected channel architecture.
-- Secure connection to the shared sealed collection container.
-- The interface geometry must be tested with users in reclined and lying positions, including different body positions and movement. A reliable seal while lying down is a key engineering challenge and must not be assumed.
+### CICAN integration layer
+- A removable, washable, discreet accessory pouch attached to the utility belt or a dedicated garment attachment point.
+- Separate clean storage for the selected device and a separate sealed/wet compartment for used or damp items.
+- Protected routing and retention loops only where compatible with the selected off-the-shelf device's instructions.
+- No improvised drilling, cutting, hose connection, valve modification or alteration of a third-party urinal.
+- The pouch must not compress the device, obstruct emergency exit, create pressure points or allow leakage to contact insulation and sleeping surfaces.
+- Include cleaning, emptying, drying and disposal guidance supplied by the device manufacturer.
 
-### Shared platform
-- Removable, leak-resistant collection container in a dedicated external pocket, physically separated from garment insulation and sleeping surfaces.
-- Secure cap, controlled venting where required, backflow prevention and a clear fill limit.
-- Detachable hose and interfaces for cleaning, drying and replacement.
-- Protected access flap that can be operated from inside the sleeping enclosure without opening the main weather shell.
-- Smooth routing that avoids pressure points, snagging, compression and interference with emergency exit.
-- Clear hygiene, disposal, cleaning and drying instructions.
+### Later proprietary development (only if justified)
+A shared collection container, dedicated hose, one-way valve or custom anatomical interface may be explored only after user research and specialist product-safety review establish a genuine unmet need. The women's interface requires particular validation across body shapes and lying positions. Do not claim hands-free use, leak-proof operation or reliable in-sleep use unless the complete combination is tested.
 
-### Scope and validation
-CICAN RELIEF is intended initially for **urination only**; it is not a bowel-movement system. The product must not be described as hands-free, leak-proof, hygienic in all conditions or usable without leaving the sleeping enclosure until repeated tests demonstrate this.
-
-Research must cover user needs, anatomy and fit variation, different sleep positions, movement, leakage, backflow, odour, capacity, cleaning, material compatibility and safe disposal. Obtain specialist hygiene/product-safety review before any commercial release.
-
+### Scope
+CICAN RELIEF is initially a urination-only optional accessory. It is not a bowel-movement system. Verify third-party product availability, instructions, intended use and supplier terms before selecting the prototype reference devices.
 ## 7. Utility belt and accessories
 
 The utility belt is a universal base component, designed to work over ordinary clothing as well as with the suit. It should provide:
