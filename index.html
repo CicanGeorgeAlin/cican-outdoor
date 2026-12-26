@@ -49,6 +49,13 @@
     .explanation{max-width:740px;margin:30px auto 0;text-align:center}
     .explanation h2,.status h2{margin:8px 0;font-size:clamp(22px,3vw,32px);letter-spacing:-.035em}
     .explanation p,.status p{margin:0 auto;color:var(--muted);font-size:14px;line-height:1.75}
+    .v1-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px auto;text-align:left}
+    .v1-list>div{padding:14px;background:var(--soft);border:1px solid var(--line);border-radius:7px}
+    .v1-list b{display:block;color:var(--olive);font-size:11px;letter-spacing:.04em;margin-bottom:5px}
+    .v1-list span{display:block;color:var(--muted);font-size:12px;line-height:1.55}
+    .guide-link{display:inline-block;margin-top:8px;color:var(--olive);font-size:11px;font-weight:900;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid var(--olive);padding-bottom:4px}
+    @media(max-width:700px){.v1-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.v1-list>div{padding:11px 9px}.v1-list span{font-size:11px}}
+    @media(max-width:390px){.v1-list{grid-template-columns:1fr}}
     .status{width:min(850px,calc(100% - 36px));margin:42px auto 0;padding:28px 22px;text-align:center;background:var(--soft);border:1px solid var(--line);border-radius:10px}
     .status p{max-width:690px}
     .closing{margin:34px auto 30px;padding:24px 18px;text-align:center;border-top:1px solid var(--line)}
@@ -101,15 +108,22 @@
       </div>
     </section>
   </main>
-  <section class="campaign-gallery" aria-label="CICAN founder campaign gallery">
-  <div class="eyebrow">THE CAMPAIGN</div><h2>One founder. One big outdoor idea.</h2>
-  <p>Explore the visual direction behind CICAN. These are concept illustrations, not photographs of a finished or tested product.</p>
-  <div class="gallery-grid">
-    <button class="gallery-image" type="button"><img src="assets/file_0000000033b891f482c53c19d87f6a5e.png" alt="CICAN outdoor concept campaign visual" loading="lazy"></button>
-    <button class="gallery-image" type="button"><img src="assets/file_00000000d0dc9243aca4e1beed1a5637.png" alt="CICAN founder-led outdoor concept campaign visual" loading="lazy"></button>
-    <button class="gallery-image" type="button"><img src="assets/file_00000000f05091f4bf393f2a66032263.png" alt="CICAN founder-led outdoor concept campaign visual" loading="lazy"></button>
+  <section class="campaign-gallery" aria-label="CICAN V1 concept systems">
+  <div class="eyebrow">THE V1 CONCEPT</div><h2>One complete system. Every function has a place.</h2>
+  <p>The current V1 concept brings together the following intended systems. Their detailed construction and performance still require professional design and validation.</p>
+  <div class="v1-list">
+    <div><b>CICAN CONNECT</b><span>Jacket-to-trouser connection architecture.</span></div>
+    <div><b>DUAL-MODE FOOTBOX</b><span>Two independent boot openings: enclosed sleeping mode and boot-deployment transition mode.</span></div>
+    <div><b>CICAN INFLATE</b><span>Proposed integrated ground cushion for cushioning and ground separation.</span></div>
+    <div><b>CICAN LIFESEED</b><span>Protected, removable seed capsule and memorial concept.</span></div>
+    <div><b>INTEGRATED URINATION SYSTEM</b><span>Separate male and female user pathways for use within the shelter concept.</span></div>
+    <div><b>CICAN RELIEF</b><span>Separate removable accessory system with male and female options.</span></div>
+    <div><b>INSULATION & WEATHER LAYERS</b><span>One integrated three-season V1 configuration; materials and performance remain unselected.</span></div>
+    <div><b>VENTILATION & EMERGENCY EXIT</b><span>Face clearance, airflow, moisture management and reachable inside release.</span></div>
+    <div><b>STORAGE, CARRY & REPAIR</b><span>Practical storage, wet/dry separation, maintenance and serviceability.</span></div>
   </div>
-  <p class="gallery-note">Concept visuals only. No performance, weather-protection, insulation or durability claims have been validated.</p>
+  <p class="gallery-note">All systems are concept-stage requirements. Inclusion in V1 does not mean the design is engineered, tested or approved.</p>
+  <p><a class="guide-link" href="concept.html">READ THE V1 CONCEPT GUIDE →</a></p>
 </section>
 <section class="status">
     <span class="eyebrow">DEVELOPMENT STATUS</span>
