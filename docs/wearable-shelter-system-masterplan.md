@@ -80,19 +80,34 @@ Important engineering limits:
 - Puncture resistance, seam welds, valve durability, repairability and leakage must be validated.
 - Do not claim a particular R-value or suitability for sub-zero use without testing.
 
-## 6. CICAN RELIEF MODULE — discreet in-shelter urination concept
+## 6. CICAN RELIEF — optional unisex urination accessory
 
-Investigate an optional, removable hygiene module that can be accessed from inside the sleeping configuration without requiring the user to exit fully.
+CICAN RELIEF is an **optional accessory**, not a compulsory part of the base suit. It is designed around one shared collection platform with two interchangeable, user-specific interfaces:
 
-Potential elements:
-- Discreet protected access opening positioned away from load-bearing seams.
-- Compatible urination interface and sealed collection container or suitable external connection.
-- One-way flow control, leak containment and secure closure.
-- Removable, washable and replaceable contact components.
-- Clear cleaning and hygiene procedure.
-- A position that avoids pressure points and does not compromise insulation or weather protection.
+### Men's interface
+- A soft, anatomically shaped external collection interface.
+- Flexible, kink-resistant hose routed through a protected channel.
+- Secure connection to the shared sealed collection container.
+- A non-return valve or equivalent flow-control design, subject to hygiene and safety testing.
 
-This is a research concept, not a validated sanitary product. It requires user research, hygiene review, leakage testing and appropriate design for different users. A separate rear-access approach for bowel movements may be investigated, but must preserve privacy, warmth, safe access and cleanability. Do not promise use without leaving the sleeping system until the design is proven.
+### Women's interface
+- A soft, flexible, anatomically shaped external collection interface intended to form a comfortable seal across a range of body shapes.
+- A low-profile connection and flexible hose routed through the same protected channel architecture.
+- Secure connection to the shared sealed collection container.
+- The interface geometry must be tested with users in reclined and lying positions, including different body positions and movement. A reliable seal while lying down is a key engineering challenge and must not be assumed.
+
+### Shared platform
+- Removable, leak-resistant collection container in a dedicated external pocket, physically separated from garment insulation and sleeping surfaces.
+- Secure cap, controlled venting where required, backflow prevention and a clear fill limit.
+- Detachable hose and interfaces for cleaning, drying and replacement.
+- Protected access flap that can be operated from inside the sleeping enclosure without opening the main weather shell.
+- Smooth routing that avoids pressure points, snagging, compression and interference with emergency exit.
+- Clear hygiene, disposal, cleaning and drying instructions.
+
+### Scope and validation
+CICAN RELIEF is intended initially for **urination only**; it is not a bowel-movement system. The product must not be described as hands-free, leak-proof, hygienic in all conditions or usable without leaving the sleeping enclosure until repeated tests demonstrate this.
+
+Research must cover user needs, anatomy and fit variation, different sleep positions, movement, leakage, backflow, odour, capacity, cleaning, material compatibility and safe disposal. Obtain specialist hygiene/product-safety review before any commercial release.
 
 ## 7. Utility belt and accessories
 
