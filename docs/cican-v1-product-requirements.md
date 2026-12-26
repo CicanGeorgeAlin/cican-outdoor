@@ -150,8 +150,10 @@ Future versions may revisit these features only after V1 has been validated.
 
 ## 8. Boot-access design questions
 
+**Selected concept direction:** two independent boot openings, one per foot. This is the current design choice for the next visual and paper prototype, not a verified engineering solution.
+
 The boot-access feature is a V1 requirement, but its construction is not yet selected. Engineering must compare:
-- One shared foot-end opening versus two independent boot ports.
+- Preferred V1 concept: two independent boot ports, one per foot. Keep this as a provisional design direction until paper mock-ups and user trials compare sealing, access and comfort against a shared opening.
 - Opening placement and orientation for different boot shapes.
 - Adjustable weather cuffs or overlapping closures around the boot/ankle.
 - Inside operation with gloves and safe closure from outside.
