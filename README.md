@@ -52,6 +52,7 @@ See [the V1 Product Requirements Specification](docs/cican-v1-product-requiremen
 - V1 is one integrated three-season suit; older modular-platform files are historical explorations only.
 - The controlling scope is `docs/cican-v1-product-requirements.md`.
 - Professional designer handoff: `docs/cican-v1-professional-design-brief.md`.
+- Drawing pack specification: `docs/v1-technical-drawing-pack-specification.md`.
 - Disclosure and collaboration guidance: `docs/ip-and-confidentiality-plan.md`.
 - Marketing and claims guidance: `docs/marketing-claims-and-brand-guide.md`.
 - Public images are concept illustrations, not engineering drawings or proof of performance.
