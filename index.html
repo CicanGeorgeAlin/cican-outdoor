@@ -93,6 +93,22 @@ footer strong{display:block;color:var(--ink);letter-spacing:.16em;font-size:12px
 .closing{border-top:0;padding-top:22px}
 @media(max-width:520px){.transformation{gap:6px}.transformation>div{padding:12px 5px}.transformation strong{font-size:9px}.transformation span{font-size:10px}.development-status{padding:24px 16px}}
 
+
+/* Public development record */
+.dev-record{width:min(980px,calc(100% - 36px));margin:18px auto 28px;padding:30px 24px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.dev-record .eyebrow{display:block;text-align:center;color:var(--olive);font-size:9px;font-weight:900;letter-spacing:.22em}
+.dev-record h2{text-align:center;font-size:clamp(22px,3vw,30px);letter-spacing:-.04em;margin:9px 0}
+.dev-record .summary{max-width:700px;margin:0 auto 20px;text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
+.dev-milestone{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.dev-milestone article{padding:16px 13px;background:#f5f7f1;border:1px solid #e4e9dc;border-radius:9px}
+.dev-milestone b{display:block;color:var(--olive);font-size:10px;letter-spacing:.13em;margin-bottom:7px}
+.dev-milestone strong{display:block;font-size:13px;line-height:1.4;margin-bottom:5px}
+.dev-milestone span{display:block;color:var(--muted);font-size:11px;line-height:1.5}
+.dev-links{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:18px}
+.dev-links a{display:inline-block;padding:11px 13px;border:1px solid var(--olive);border-radius:4px;color:var(--olive);font-size:10px;font-weight:900;letter-spacing:.07em;text-decoration:none}
+.dev-links a:hover{background:var(--olive);color:#fff}
+.dev-disclaimer{margin:18px auto 0;max-width:760px;text-align:center;color:var(--muted);font-size:11px;line-height:1.65}
+@media(max-width:650px){.dev-record{padding:23px 15px}.dev-milestone{grid-template-columns:1fr}.dev-links{display:grid;grid-template-columns:1fr}.dev-links a{text-align:center}}
 </style></head>
 <body>
 <header><div class="brand">CICAN<small>GEORGE ALIN</small></div></header>
@@ -153,6 +169,26 @@ footer strong{display:block;color:var(--ink);letter-spacing:.16em;font-size:12px
 <p class="caption">Concept illustrations. Design, usability, hygiene, materials and performance remain subject to prototype development and testing.</p>
 </section>
 </main>
+
+<section class="dev-record" aria-labelledby="development-record-title">
+<span class="eyebrow">PRODUCT DEVELOPMENT / DOCUMENTATION MILESTONE</span>
+<h2 id="development-record-title">A concept documented. The engineering work comes next.</h2>
+<p class="summary">CICAN V1 now has a consolidated 60-sheet visual concept drawing pack, alongside written product requirements, a transformation map and a professional design brief. This is a real documentation milestone — not a claim that the product has already been engineered, built or tested.</p>
+<div class="dev-milestone">
+<article><b>01 / DEFINED</b><strong>One integrated V1 product</strong><span>Product scope, core components, transformation intent and key design decisions documented.</span></article>
+<article><b>02 / DOCUMENTED</b><strong>60-sheet concept drawing pack</strong><span>Visual system views, interfaces, safety questions, validation areas and professional handover needs assembled.</span></article>
+<article><b>03 / NEXT STAGE</b><strong>Professional review & prototyping</strong><span>Technical design, material selection, functional mock-ups and evidence-led testing remain ahead.</span></article>
+</div>
+<div class="dev-links" aria-label="Public CICAN development documents">
+<a href="https://github.com/CicanGeorgeAlin/cican-outdoor/blob/main/docs/cican-v1-product-requirements.md" target="_blank" rel="noopener">V1 PRODUCT REQUIREMENTS ↗</a>
+<a href="https://github.com/CicanGeorgeAlin/cican-outdoor/blob/main/docs/cican-v1-transformation-map.md" target="_blank" rel="noopener">TRANSFORMATION MAP ↗</a>
+<a href="https://github.com/CicanGeorgeAlin/cican-outdoor/blob/main/docs/cican-v1-professional-design-brief.md" target="_blank" rel="noopener">PROFESSIONAL DESIGN BRIEF ↗</a>
+<a href="https://github.com/CicanGeorgeAlin/cican-outdoor/blob/main/docs/v1-technical-drawing-pack-specification.md" target="_blank" rel="noopener">DRAWING PACK SPECIFICATION ↗</a>
+<a href="https://github.com/CicanGeorgeAlin/cican-outdoor/tree/main/docs" target="_blank" rel="noopener">ALL PROJECT DOCUMENTS ↗</a>
+</div>
+<p class="dev-disclaimer">The 60 sheets are concept-stage visual documentation, not production patterns or certified engineering drawings. No prototype, independent performance test, certification or commercial product is claimed at this stage.</p>
+</section>
+
 <section class="development-status">
 <span>AN IDEA IN DEVELOPMENT</span>
 <h2>From concept to reality.</h2>
