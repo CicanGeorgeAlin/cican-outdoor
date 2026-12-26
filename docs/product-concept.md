@@ -1,5 +1,7 @@
 # CICAN Product Concept — V0.1
 
+> **SUPERSESSION NOTICE — 26 December 2026:** This document contains earlier concept exploration and is not the controlling V1 specification. The current V1 is one complete integrated three-season suit, with dual-mode footbox and LIFESEED. Do not treat older detachable-sleeve, interchangeable-thermal-module or customer-modular-platform language as a V1 requirement. Follow [the current V1 Product Requirements](cican-v1-product-requirements.md) and [Professional Design Brief](cican-v1-professional-design-brief.md).
+
 ## Vision
 Create a modular personal outdoor system that allows a user to move between wearable protection and an insulated sleeping configuration without carrying several unrelated products.
 
