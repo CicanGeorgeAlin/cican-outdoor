@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">CICAN three-colour brand palette</title><desc id="desc">Deep forest, field olive and signal lime colour palette.</desc>
+<rect width="1200" height="360" rx="28" fill="#111A15"/>
+<g font-family="Arial,sans-serif">
+<text x="54" y="58" fill="#F4F4EC" font-size="22" font-weight="700" letter-spacing="5">CICAN / CORE COLOUR SYSTEM</text>
+<rect x="54" y="92" width="344" height="190" rx="18" fill="#111A15" stroke="#60705B" stroke-width="2"/>
+<rect x="428" y="92" width="344" height="190" rx="18" fill="#71845A"/>
+<rect x="802" y="92" width="344" height="190" rx="18" fill="#D5E66C"/>
+<text x="78" y="235" fill="#F4F4EC" font-size="24" font-weight="700">DEEP FOREST</text><text x="78" y="263" fill="#C5CBBE" font-size="18">#111A15</text>
+<text x="452" y="235" fill="#FFFFFF" font-size="24" font-weight="700">FIELD OLIVE</text><text x="452" y="263" fill="#FFFFFF" font-size="18">#71845A</text>
+<text x="826" y="235" fill="#172016" font-size="24" font-weight="700">SIGNAL LIME</text><text x="826" y="263" fill="#172016" font-size="18">#D5E66C</text>
+</g></svg>
