@@ -6,6 +6,8 @@
 **Tagline:** ONE SYSTEM. MORE FREEDOM.  
 **Status:** Frozen concept direction for engineering development. This is not a manufacturing-ready specification or tested product.
 
+> **V1 scope decision (current):** The first product is being developed as one complete integrated product for three-season outdoor enthusiasts, not as a customer-configurable modular platform. The V1 Product Requirements Specification at [docs/cican-v1-product-requirements.md](cican-v1-product-requirements.md) is the controlling document for first-version scope. References below to interchangeable thermal modules and future accessories are broader concept directions only; they are not V1 launch requirements. V1 starts with one integrated insulation configuration. Product variants may be reconsidered only after the complete first product is validated.
+
 ## 1. The defining product promise
 
 The user wears the complete system as an outdoor suit. When tired or conditions deteriorate, the user sits or kneels and operates a coordinated sequence of zippers and protected connections. Selected closures open while other closures engage, transforming the suit around the wearer into an insulated sleeping enclosure.
@@ -120,9 +122,9 @@ Initial accessory candidates:
 - Carry/compression bag with wet/dry separation.
 - Repair kit and replaceable connection hardware.
 
-## 8. Interchangeable thermal architecture
+## 8. Future thermal architecture — deferred beyond V1
 
-The one-base strategy remains approved:
+The following interchangeable thermal architecture is retained as a possible future direction only. It is not part of the V1 customer proposition or first prototype requirement. V1 uses one integrated insulation configuration selected for the three-season recreational use objective:
 - **Summer:** low-bulk insulation or shell-only use for milder conditions.
 - **All-Season:** medium insulation for versatile general use.
 - **Expedition:** specialist high-loft configuration requiring dedicated moisture, fit and thermal testing.
@@ -154,6 +156,8 @@ CICAN is an early-stage product concept. There is no confirmed manufactured prot
 Do not claim that the system is safe at -20°C, fully waterproof in all conditions, or suitable for climbing, polar expeditions or military use until the assembled product has been appropriately tested.
 
 ## 11. Development sequence
+
+For the current V1 order of work, follow [the V1 Product Requirements Specification](cican-v1-product-requirements.md). The sequence below records the broader engineering-development context and must be interpreted within the V1 scope decision above.
 
 1. Freeze body coverage and transformation requirements.
 2. Draw a complete zipper/connection map for jacket, trousers and sleeping configuration.
