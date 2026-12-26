@@ -84,6 +84,40 @@ Design intent:
 
 The inside release must remain accessible even if the wearer is tired, wearing gloves or lying in an awkward position.
 
+## 4A. Dual-mode foot section — V1 requirement
+
+The foot section must support two intended configurations:
+
+### Mode 1 — Enclosed sleeping mode
+- Both feet and lower legs are enclosed in a shaped, insulated footbox, like a conventional sleeping bag.
+- The footbox should avoid excessive compression and preserve comfortable movement.
+- Boot access openings remain fully closed and protected.
+- The footbox underside must be durable enough for the intended ground-contact arrangement.
+
+### Mode 2 — Boot-deployment / ready-to-move mode
+- The wearer can open dedicated foot-end access panels from inside the enclosure.
+- The openings should allow the wearer to extend their feet while keeping their boots on, without climbing out of the sleeping enclosure or removing the boots.
+- A proposed adjustable weather cuff or overlapping closure around the boot/ankle area should limit drafts and water entry when the boot is deployed. The exact construction is not selected.
+- Openings must be closable again from inside and, where practical, from outside.
+- The design must accommodate a realistic range of boot shapes and sizes without excessive force or damage.
+- The wearer must be able to move from this mode into the standing/walking configuration without becoming tangled in the footbox or ground-cushion system.
+
+This mode is intended to support a quicker transition from rest to movement. It is not a claim that the wearer can safely walk while still connected to a sleeping enclosure. The final sequence must release the enclosure fully before walking.
+
+**Important distinction:** Boot-deployment mode is a transition / ready-to-move configuration, not the normal sleeping configuration. Leaving boots or feet exposed during sleep may create cold, wet and injury risks. The enclosure must retain a clear, safe exit path.
+
+### Engineering questions for the dual-mode footbox
+- One shared foot-end opening or two independent boot ports?
+- How will the opening seal around different boot uppers and laces?
+- Can the closure be operated from inside with gloves?
+- Can the opening be closed securely if the wearer chooses enclosed sleeping mode?
+- Will boot soles carry mud, grit or water into the sleeping enclosure?
+- Can the boot ports be reinforced without creating uncomfortable hard edges?
+- Does the opening compromise insulation, waterproofing, ground protection or emergency exit?
+- Can the boot ports be repaired or replaced without rebuilding the complete lower section?
+
+These questions require paper layouts, textile samples and user trials before the design is frozen.
+
 ## 4. Proposed garment zones to map on a technical drawing
 
 A designer should create front, back, left, right and inside views and identify:
@@ -97,7 +131,7 @@ A designer should create front, back, left, right and inside views and identify:
 7. Trouser outer-leg conversion panels.
 8. Inner-leg and crotch zones, with particular attention to comfort and safe movement.
 9. Knee and seat reinforcement zones.
-10. Integrated footbox.
+10. Dual-mode footbox: enclosed sleeping configuration and closable boot-deployment openings.
 11. Ground-facing underside and ground-cushion interface.
 12. Ventilation openings and inside emergency releases.
 13. Utility belt and removable storage locations.
