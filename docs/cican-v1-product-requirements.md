@@ -105,6 +105,21 @@ CICAN RELIEF remains a **separate optional accessory research concept**, not a r
 
 The detailed paper-level user journey is recorded in [the V1 Wear-to-Shelter Transformation Map](cican-v1-transformation-map.md). It is a concept map, not an approved zipper layout.
 
+
+### 4.9 Integrated end-of-life memorial feature — CICAN LIFESEED
+
+**CICAN LIFESEED is a standard design requirement across CICAN outdoor suits, including V1.** It is an integrated memorial feature, not a separate customer-selectable accessory.
+
+- Include a discreet, protected, removable seed capsule or equivalent memorial component in the suit's design.
+- Keep it physically separate from insulation, weather membranes, sleeping surfaces and ordinary storage contents. It must not compromise garment comfort, hygiene, thermal performance, waterproofing, repairability or safe transformation.
+- Protect stored seeds from moisture, heat, crushing and contamination during the garment's normal service life. Seed viability and storage life must be tested; do not promise either until verified.
+- At end of life, the capsule is intended to be removed and used through an approved memorial planting or burial process. It must not be assumed that seeds can safely or successfully germinate directly from human remains.
+- Select species only after checking the burial site's rules, local native status, provenance, soil, climate, invasive-species risk and ecological suitability. Where direct seed placement is unsuitable, the memorial process may use an approved seedling or separate planting location.
+- Do not place loose seeds throughout the garment or insulation. Use a contained, clearly identified compartment that can be removed without cutting or damaging the suit.
+- No claim that the garment is biodegradable, compostable, suitable for burial, or that a tree will grow from remains is permitted until the complete materials and process have been independently assessed and accepted by relevant authorities / burial operators.
+
+The concept is a living memorial: **return to nature; leave something growing.** It must be developed respectfully, with the deceased person's wishes and the family's choices respected. LIFESEED is not a substitute for lawful funeral arrangements or an approved burial location.
+
 ## 5. Transformation experience
 
 The following is a user-experience sequence, not a final zipper instruction:
