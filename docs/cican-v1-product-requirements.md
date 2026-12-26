@@ -99,6 +99,8 @@ The zipper routing and exact sequence are **not frozen**. They require full-scal
 ### 4.8 CICAN RELIEF
 CICAN RELIEF remains a **separate optional accessory research concept**, not a required part of the V1 core product or a reason to delay its core transformation prototype. Initial investigation should consider suitable unmodified, commercially available products and their manufacturer instructions. Any integration requires separate hygiene, leakage, cleaning, ergonomic and safety validation. No hands-free, leak-proof or in-sleep-use claim is permitted without evidence.
 
+The detailed paper-level user journey is recorded in [the V1 Wear-to-Shelter Transformation Map](cican-v1-transformation-map.md). It is a concept map, not an approved zipper layout.
+
 ## 5. Transformation experience
 
 The following is a user-experience sequence, not a final zipper instruction:
