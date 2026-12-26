@@ -1,6 +1,8 @@
 # CICAN Fundraising Campaign Plan
 
-**Project:** CICAN — Modular Personal Outdoor System  
+> **SUPERSESSION NOTICE — 26 December 2026:** This file preserves earlier concept exploration. It is not the controlling V1 specification. V1 is one complete integrated three-season suit with dual-mode footbox and LIFESEED. Older detachable-sleeve, interchangeable-thermal-module and customer-modular-platform language is not a V1 requirement. Follow [V1 Product Requirements](cican-v1-product-requirements.md) and [Professional Design Brief](cican-v1-professional-design-brief.md).
+
+**Project:** CICAN Wearable Shelter System — integrated V1 concept  
 **Tagline:** ONE SYSTEM. MORE FREEDOM.  
 **Founder:** CICAN GEORGE ALIN  
 **Stage:** Early concept and product-development planning  
@@ -8,7 +10,7 @@
 
 ## 1. Campaign purpose
 
-Raise funds to take CICAN from a documented concept into an engineered, functional prototype that can be tested. The first development objective is to validate the core transformation: an insulated outdoor jacket that can connect to a lower insulated module to form a personal sleeping system, with detachable sleeves as a secondary configuration.
+Raise funds to take CICAN from a documented concept into an engineered, functional prototype that can be tested. The first development objective is to validate the core transformation: an insulated outdoor jacket that can connect to a lower insulated module to form a personal sleeping system, with a dual-mode footbox and integrated LIFESEED memorial capsule concept.
 
 This campaign is not a sale or preorder of a finished product. No finished product, tested performance rating, production run, delivery date, or manufacturing partner is being promised.
 
