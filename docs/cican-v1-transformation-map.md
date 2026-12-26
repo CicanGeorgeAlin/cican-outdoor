@@ -86,6 +86,8 @@ The inside release must remain accessible even if the wearer is tired, wearing g
 
 ## 4A. Dual-mode foot section — V1 requirement
 
+**Preferred layout:** two independent boot-access openings, one for each foot. This is the selected concept direction for the next drawing. It is not yet a production-ready or tested mechanism.
+
 The foot section must support two intended configurations:
 
 ### Mode 1 — Enclosed sleeping mode
@@ -107,7 +109,7 @@ This mode is intended to support a quicker transition from rest to movement. It 
 **Important distinction:** Boot-deployment mode is a transition / ready-to-move configuration, not the normal sleeping configuration. Leaving boots or feet exposed during sleep may create cold, wet and injury risks. The enclosure must retain a clear, safe exit path.
 
 ### Engineering questions for the dual-mode footbox
-- One shared foot-end opening or two independent boot ports?
+- Preferred V1 concept: two independent boot ports, one per foot. This is a design direction, not a frozen construction detail; compare against a shared opening during paper prototyping.
 - How will the opening seal around different boot uppers and laces?
 - Can the closure be operated from inside with gloves?
 - Can the opening be closed securely if the wearer chooses enclosed sleeping mode?
