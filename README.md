@@ -14,7 +14,7 @@ The defining goal is to make the transition from moving to resting possible with
 
 Core colours: Deep Forest `#111A15`, Field Olive `#71845A`, Signal Lime `#D5E66C`, with white and grey neutrals.
 
-## Approved product architecture
+## V1 product direction — complete product first
 
 - **Jacket module:** hooded, articulated, weather-facing upper-body system.
 - **Trouser modules:** wearable insulated legs that unzip and reconfigure into sleeping enclosure panels.
@@ -36,7 +36,7 @@ This is a design ambition, not a proven waterproof claim. The zipper map, storm 
 
 This repository documents a concept and engineering-development direction. There is no confirmed manufactured prototype, certified waterproof or thermal rating, or proven extreme-weather performance. Concept illustrations are not technical drawings or proof of performance.
 
-See [the Wearable Shelter System masterplan](docs/wearable-shelter-system-masterplan.md) for the full architecture, modules, safety requirements and development sequence.
+See [the V1 Product Requirements Specification](docs/cican-v1-product-requirements.md) for the current first-product scope, and [the Wearable Shelter System masterplan](docs/wearable-shelter-system-masterplan.md) for broader concept history and engineering context.
 
 ## Website
 
