@@ -1,6 +1,6 @@
 # CICAN — Wearable Shelter System
 
-**ONE SYSTEM. MORE FREEDOM.**
+**WEAR. SLEEP. MOVE.**
 
 CICAN is an early-stage concept for a **Wearable Shelter System**: one complete integrated outdoor suit designed to transform around the wearer from jacket-and-trousers mode into an insulated sleeping enclosure, then back into wearable clothing. V1 is not a customer-configurable modular product platform; component names describe parts of the integrated system.
 
@@ -10,7 +10,8 @@ The defining goal is to make the transition from moving to resting possible with
 
 **Founder:** CICAN GEORGE ALIN  
 **Positioning:** Wearable Shelter System  
-**Tagline:** ONE SYSTEM. MORE FREEDOM.
+**Primary tagline:** WEAR. SLEEP. MOVE.  
+**Campaign concept:** BUY TO DIE — exploratory creative line, not the product promise.
 
 Core colours: Deep Forest `#111A15`, Field Olive `#71845A`, Signal Lime `#D5E66C`, with white and grey neutrals.
 
@@ -45,6 +46,15 @@ This is a design ambition, not a proven waterproof claim. The zipper map, storm 
 This repository documents a concept and engineering-development direction. There is no confirmed manufactured prototype, certified waterproof or thermal rating, or proven extreme-weather performance. Concept illustrations are not technical drawings or proof of performance.
 
 See [the V1 Product Requirements Specification](docs/cican-v1-product-requirements.md) for the current first-product scope, and [the Wearable Shelter System masterplan](docs/wearable-shelter-system-masterplan.md) for broader concept history and engineering context.
+
+## Current design and IP controls
+
+- V1 is one integrated three-season suit; older modular-platform files are historical explorations only.
+- The controlling scope is `docs/cican-v1-product-requirements.md`.
+- Professional designer handoff: `docs/cican-v1-professional-design-brief.md`.
+- Disclosure and collaboration guidance: `docs/ip-and-confidentiality-plan.md`.
+- Marketing and claims guidance: `docs/marketing-claims-and-brand-guide.md`.
+- Public images are concept illustrations, not engineering drawings or proof of performance.
 
 ## Website
 
