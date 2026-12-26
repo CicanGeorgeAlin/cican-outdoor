@@ -20,11 +20,18 @@ Core colours: Deep Forest `#111A15`, Field Olive `#71845A`, Signal Lime `#D5E66C
 - **Trouser modules:** wearable insulated legs that unzip and reconfigure into sleeping enclosure panels.
 - **Utility belt:** modular connection and pouch interface, removable/repositionable for sleep comfort.
 - **Sleeping enclosure:** jacket and trouser components connect into one insulated cocoon with hood and foot area.
-- **Interchangeable thermal modules:** Summer, All-Season and specialist Expedition configurations.
+- **Integrated three-season insulation:** one complete V1 configuration; other thermal options are future research only.
 - **CICAN CONNECT:** protected, repairable connection architecture.
 - **CICAN INFLATE:** proposed low-profile inflatable ground-cushion module.
-- **CICAN RELIEF MODULE:** research concept for discreet in-shelter urination access and hygiene.
+- **CICAN RELIEF:** optional accessory research concept, outside the core transformation prototype.
+- **CICAN LIFESEED:** standard integrated, removable end-of-life memorial seed capsule, subject to ecological and burial-process validation.
 - **Carry system:** compact storage and wet/dry separation for detached components.
+
+## CICAN LIFESEED — standard across every suit
+
+Every CICAN outdoor suit is designed to include a discreet, protected, removable seed capsule or equivalent memorial component. It is kept separate from insulation and sleeping surfaces, and is intended for use in an approved memorial planting or burial process at end of life. Species and planting methods must be suitable for the actual location and comply with ecological and burial-ground requirements. Seed viability and any biodegradability or tree-growth claims require evidence; direct growth from human remains is not guaranteed.
+
+**Return to nature. Leave something growing.**
 
 ## Critical product principle
 
