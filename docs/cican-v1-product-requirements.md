@@ -54,7 +54,7 @@ The complete product is defined as one coordinated system with these elements:
 - Coordinated outdoor trousers with integrated insulation.
 - Conversion panels and closures that reconfigure into the lower sleeping enclosure.
 - Shaped knee, seat and leg areas for movement and resting.
-- Integrated foot section in sleep mode.
+- Dual-mode foot section: a fully enclosed insulated footbox for normal sleeping, plus closable boot-access openings that allow the wearer to extend booted feet without climbing out of the enclosure. The detailed geometry and weather sealing remain to be engineered and tested.
 - Weather protection at the seat, knees, lower legs and all conversion joins.
 
 ### 4.3 Integrated transformation and connection architecture
@@ -75,7 +75,11 @@ The zipper routing and exact sequence are **not frozen**. They require full-scal
 - Hood/head opening designed for comfort, ventilation and safe breathing.
 - Closable access openings that do not compromise weather protection.
 - Foot area shaped to avoid excessive compression.
+- Dual-mode footbox: enclosed sleeping mode with the openings closed; boot-deployment / ready-to-move mode with dedicated access openings that allow booted feet to extend without the wearer climbing out of the enclosure.
+- Boot ports should have adjustable, closable weather protection around the boot/ankle area, with operation from inside where practical. Exact design is unresolved.
 - A rapid, intuitive exit must always remain possible from inside.
+
+**Boot-access safety note:** Boot-deployment mode is intended to make the transition from rest to movement quicker. It is not permission to walk while still entangled in the sleeping enclosure. The user must be able to release the enclosure fully before standing or walking. The boot ports must not compromise emergency exit, thermal continuity or weather protection.
 
 ### 4.5 Integrated ground-cushion concept — CICAN INFLATE
 - Low-profile inflatable cushion intended to improve comfort and create separation from uneven or damp ground.
@@ -144,7 +148,20 @@ To protect focus and the €0 development stage, V1 will not initially include:
 
 Future versions may revisit these features only after V1 has been validated.
 
-## 8. Measurements and specifications still to be established
+## 8. Boot-access design questions
+
+The boot-access feature is a V1 requirement, but its construction is not yet selected. Engineering must compare:
+- One shared foot-end opening versus two independent boot ports.
+- Opening placement and orientation for different boot shapes.
+- Adjustable weather cuffs or overlapping closures around the boot/ankle.
+- Inside operation with gloves and safe closure from outside.
+- Mud, grit and water management so boot soles do not contaminate the sleeping area.
+- Reinforcement, abrasion resistance, insulation continuity and repairability.
+- A safe, snag-free sequence to fully release the enclosure before walking.
+
+Boot-deployment mode is for transition / ready-to-move use, not for sleeping with exposed feet in cold or wet conditions. No waterproof or thermal performance is claimed until tested.
+
+## 9. Measurements and specifications still to be established
 
 Do not invent dimensions, weights, material grades, prices or performance ratings. Establish them through research, pattern development, supplier information and prototype testing.
 
@@ -162,7 +179,7 @@ Open engineering decisions include:
 - Cleaning, washing, drying and repair procedures.
 - Manufacturing method, minimum order quantity and cost.
 
-## 9. Safety and verification requirements
+## 10. Safety and verification requirements
 
 Before any performance claim or commercial launch, the complete assembled product must be evaluated for:
 - Emergency exit from inside the sleeping enclosure.
@@ -178,7 +195,7 @@ Before any performance claim or commercial launch, the complete assembled produc
 
 A fabric waterproof rating alone does not establish that the complete garment or transformation process is waterproof. A thin inflatable cushion is not automatically an insulated sleeping mat.
 
-## 10. €0 development phase — work that can be completed now
+## 11. €0 development phase — work that can be completed now
 
 No purchase, paid sample order, paid design service or manufacturing commitment is authorised in this phase.
 
@@ -196,7 +213,7 @@ Free work can include:
 
 Do not claim a physical prototype exists. Do not incur costs or promise rewards, delivery dates or product performance in a fundraiser before the project is ready.
 
-## 11. Development gates
+## 12. Development gates
 
 ### Gate 1 — Product definition
 **Evidence:** This V1 specification reviewed and open decisions recorded.
@@ -218,7 +235,7 @@ Do not claim a physical prototype exists. Do not incur costs or promise rewards,
 
 No gate is considered passed merely because a document or illustration has been created.
 
-## 12. Current status and claims discipline
+## 13. Current status and claims discipline
 
 CICAN V1 is a product concept under development. There is no confirmed functional prototype, production-ready pattern, certified thermal rating, waterproof rating, safety certification or verified manufacturing cost. Illustrations are conceptual and are not technical drawings.
 
