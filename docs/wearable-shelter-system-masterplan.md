@@ -1,8 +1,10 @@
 # CICAN Wearable Shelter System — Master Product Architecture
 
+> **SUPERSESSION NOTICE — 26 December 2026:** This file preserves earlier concept exploration. It is not the controlling V1 specification. V1 is one complete integrated three-season suit with dual-mode footbox and LIFESEED. Older detachable-sleeve, interchangeable-thermal-module and customer-modular-platform language is not a V1 requirement. Follow [V1 Product Requirements](cican-v1-product-requirements.md) and [Professional Design Brief](cican-v1-professional-design-brief.md).
+
 **Founder:** CICAN GEORGE ALIN  
 **Product:** CICAN Wearable Shelter System  
-**Positioning:** A modular outdoor suit that transforms between wearable clothing and an integrated sleeping shelter.  
+**Positioning:** One complete integrated outdoor suit that transforms between wearable clothing and an insulated sleeping shelter.  
 **Tagline:** ONE SYSTEM. MORE FREEDOM.  
 **Status:** Frozen concept direction for engineering development. This is not a manufacturing-ready specification or tested product.
 
