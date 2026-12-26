@@ -1,30 +1,74 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="CICAN Wearable Shelter System by Cican George Alin. A modular outdoor suit designed to transform into an integrated insulated sleeping shelter.">
-<meta property="og:title" content="CICAN — Wearable Shelter System">
-<meta property="og:description" content="Wear your shelter. Transform when you need it.">
-<meta property="og:image" content="https://cicangeorgealin.github.io/cican-outdoor/assets/cican-product-views.webp">
-<title>CICAN — Wearable Shelter System</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="description" content="CICAN — The Wearable Shelter System. Wear. Sleep. Move. One modular outdoor system by CICAN GEORGE ALIN.">
+<meta property="og:title" content="CICAN — The Wearable Shelter System">
+<meta property="og:description" content="Wear. Sleep. Move. One system. More freedom.">
+<meta property="og:image" content="https://cicangeorgealin.github.io/cican-outdoor/file_00000000d384924395ac70bdbd4b9aa8.png">
+<title>CICAN — The Wearable Shelter System</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <style>
-:root{--ink:#172018;--muted:#687267;--line:#e6eae3;--paper:#fff;--soft:#f4f6f1;--olive:#71845a;--lime:#d5e66c}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif}a{color:inherit}.wrap{width:min(1120px,calc(100% - 38px));margin:auto}
-header{height:68px;position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{text-decoration:none;font-size:.82rem;font-weight:900;letter-spacing:.14em}.brand small{display:block;color:var(--muted);font-size:.56rem;letter-spacing:.16em;margin-top:3px}.links{display:flex;gap:21px;font-size:.74rem;color:var(--muted)}.links a{text-decoration:none}
-.hero{padding:42px 0 28px}.hero-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:center}.kicker{font-size:.64rem;letter-spacing:.19em;text-transform:uppercase;font-weight:850;color:var(--olive)}h1{font-size:clamp(3.2rem,8vw,6.6rem);line-height:.86;letter-spacing:-.085em;margin:13px 0 17px}.lead{max-width:470px;color:var(--muted);font-size:1rem}.hero-art{background:var(--soft);border:1px solid var(--line)}.hero-art img{width:100%;display:block}.fine{font-size:.67rem;color:#828a80;margin-top:10px}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:21px}.btn{display:inline-block;text-decoration:none;padding:12px 16px;border:1px solid var(--ink);font-size:.7rem;font-weight:850}.btn.primary{background:var(--ink);color:#fff}.strip{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-block:1px solid var(--line);padding:14px 0;font-size:.64rem;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}.strip b{color:var(--ink)}
-section{padding:62px 0;border-bottom:1px solid var(--line)}.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:22px}.head h2{font-size:clamp(2.2rem,5vw,4rem);line-height:.92;letter-spacing:-.075em;margin:8px 0 0}.head p{max-width:410px;color:var(--muted);font-size:.85rem;margin:0}.wide{width:100%;display:block;background:var(--soft);border:1px solid var(--line)}.caption{display:flex;justify-content:space-between;gap:12px;padding:9px 2px;color:var(--muted);font-size:.68rem}.caption b{color:var(--ink);letter-spacing:.1em;text-transform:uppercase}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.split img{width:100%;display:block;background:var(--soft);border:1px solid var(--line)}.split h3{font-size:clamp(1.8rem,4vw,2.7rem);line-height:.98;letter-spacing:-.06em;margin:9px 0}.split p{font-size:.85rem;color:var(--muted)}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.tile{border:1px solid var(--line);padding:18px}.tile small{font-size:.61rem;letter-spacing:.14em;color:var(--olive);font-weight:850}.tile h3{font-size:1.08rem;margin:7px 0}.tile p{font-size:.78rem;color:var(--muted);margin:0}
-.banner{background:var(--ink);color:#fff;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}.banner h2{font-size:clamp(2.2rem,5vw,4rem);line-height:.9;letter-spacing:-.07em;margin:8px 0}.banner p{max-width:470px;color:#c5ccbf;font-size:.84rem}.banner .btn{background:var(--lime);border-color:var(--lime);color:var(--ink)}footer{padding:22px 0 32px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.68rem}footer b{color:var(--ink);letter-spacing:.12em}
-@media(max-width:760px){.hero-grid,.split{grid-template-columns:1fr}.hero-art{order:-1}.head{display:block}.head p{margin-top:12px}.tiles{grid-template-columns:1fr}.banner{display:block}.banner .btn{display:block;text-align:center;margin-top:16px}}
-@media(max-width:560px){.wrap{width:calc(100% - 28px)}header{height:62px}.links{gap:11px;font-size:.66rem}.links a:nth-child(1),.links a:nth-child(3){display:none}.hero{padding:24px 0}.hero-grid{gap:16px}h1{font-size:3.55rem}.lead{font-size:.92rem}.strip{font-size:.55rem}section{padding:43px 0}.tiles{gap:9px}.tile{padding:15px}.banner{padding:23px}footer{display:block}footer span{display:block;margin-top:6px}}
-</style></head><body>
-<header><div class="wrap"><nav><a class="brand" href="#top">CICAN GEORGE ALIN<small>WEARABLE SHELTER SYSTEM</small></a><div class="links"><a href="#concept">The concept</a><a href="design.html">Product design</a><a href="#modules">Modules</a><a href="#relief">RELIEF</a><a href="#founder">Founder</a></div></nav></div></header>
+:root{--ink:#111511;--olive:#71845a;--lime:#d5e66c;--line:#e7e9e3;--muted:#70766d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}.wrap{width:min(1440px,calc(100% - 32px));margin:auto}
+header{height:66px;position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{text-decoration:none;font-size:1rem;font-weight:950;letter-spacing:.13em}.brand small{display:block;font-size:.55rem;letter-spacing:.3em;color:var(--muted);margin-top:3px}
+.navlinks{display:flex;gap:22px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.navlinks a{text-decoration:none}
+.hero{padding:30px 0 22px}.eyebrow{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;font-weight:900;color:var(--olive)}
+.hero h1{font-size:clamp(3.2rem,8vw,7.8rem);letter-spacing:-.085em;line-height:.83;margin:12px 0 16px;font-weight:950}
+.hero-line{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:20px}.hero-line p{max-width:330px;color:var(--muted);font-size:.88rem;line-height:1.55;margin:0 0 4px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.photo{position:relative;margin:0;background:#f6f7f3;border:1px solid var(--line);overflow:hidden;cursor:zoom-in}
+.photo img{display:block;width:100%;height:auto;transition:transform .35s ease}
+.photo:hover img{transform:scale(1.012)}
+.photo button{position:absolute;right:13px;bottom:13px;border:0;border-radius:999px;background:#111d;color:white;padding:10px 13px;font-size:.65rem;font-weight:900;letter-spacing:.1em;cursor:zoom-in;opacity:.92}
+.photo figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;background:white;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:900}
+.photo figcaption span{color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:none}
+.statement{padding:58px 0 64px;text-align:center}.statement p{font-size:clamp(2rem,5.5vw,5.4rem);line-height:.94;letter-spacing:-.07em;font-weight:950;margin:0}.statement em{font-style:normal;color:var(--olive)}
+.footer{border-top:1px solid var(--line);padding:20px 0 30px;display:flex;justify-content:space-between;gap:16px;font-size:.67rem;color:var(--muted);letter-spacing:.06em}.footer strong{color:var(--ink);letter-spacing:.14em}
+.viewer{position:fixed;inset:0;z-index:100;background:rgba(7,10,8,.96);display:none;align-items:center;justify-content:center;padding:62px 18px 34px}
+.viewer.open{display:flex}.viewer img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 10px 60px #0008}
+.close,.prev,.next{position:absolute;border:1px solid #ffffff55;background:#111d;color:white;border-radius:999px;cursor:pointer;display:grid;place-items:center}
+.close{right:18px;top:15px;width:42px;height:42px;font-size:25px}.prev,.next{top:50%;transform:translateY(-50%);width:46px;height:46px;font-size:25px}.prev{left:16px}.next{right:16px}
+.viewer-count{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);color:#fff;font-size:.72rem;letter-spacing:.12em}
+@media(max-width:680px){.wrap{width:calc(100% - 20px)}header{height:58px}.brand{font-size:.85rem}.navlinks{gap:12px;font-size:.59rem}.navlinks a:nth-child(2){display:none}.hero{padding:24px 0 14px}.hero-line{display:block}.hero h1{font-size:clamp(3.25rem,15vw,5.5rem)}.hero-line p{margin-top:12px;font-size:.83rem}.gallery{grid-template-columns:1fr;gap:12px}.photo figcaption{padding:10px 11px;font-size:.63rem}.photo button{right:9px;bottom:45px;padding:8px 10px}.statement{padding:43px 0 48px}.footer{display:block}.footer span{display:block;margin-top:8px}.viewer{padding:60px 8px 40px}.prev{left:6px}.next{right:6px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#top">CICAN<small>GEORGE ALIN</small></a><div class="navlinks"><a href="#gallery">Explore the system</a><a href="#relief">CICAN RELIEF</a></div></nav></div></header>
 <main id="top">
-<div class="wrap hero"><div class="hero-grid"><div><div class="kicker">A new way to stay outdoors</div><h1>WEAR YOUR<br>SHELTER.</h1><p class="lead">A modular outdoor suit designed to transform around the wearer — from jacket and trousers into an integrated insulated sleeping shelter, then back into wearable clothing.</p><div class="actions"><a class="btn primary" href="design.html">EXPLORE THE SYSTEM</a><a class="btn" href="#concept">THE IDEA ↓</a></div><p class="fine">Early-stage concept · Physical prototypes and performance testing are required.</p></div><div class="hero-art"><img src="assets/cican-product-views.webp" alt="Early CICAN modular outdoor product concept"></div></div><div class="strip"><span><b>01</b> Wear</span><span><b>02</b> Transform</span><span><b>03</b> Shelter</span><span><b>04</b> Continue</span></div></div>
-<section id="concept"><div class="wrap"><div class="head"><div><div class="kicker">The defining idea</div><h2>One suit. Two modes.</h2></div><p>Wear the complete outdoor suit. When you need to rest, coordinated protected zippers and connections are designed to transform it into an integrated insulated sleeping enclosure — without removing the clothes underneath.</p></div><img class="wide" src="assets/cican-design-overview.webp" alt="CICAN wearable suit and sleeping shelter concept transformation"><div class="caption"><b>01 / Wear → transform → rest</b><span>Concept visualization · exact transformation sequence requires prototype validation</span></div></div></section>
-<section><div class="wrap split"><img src="assets/cican-expandable-fit.svg" alt="CICAN adjustable fit and thermal liner concept"><div><div class="kicker">Designed for movement</div><h3>Move freely. Rest comfortably.</h3><p>Articulated knees and elbows, adjustable fit and carefully placed conversion openings are intended to support walking, climbing, kneeling and sleeping. The complete transformation must be tested before the pattern is finalised.</p><a class="btn" href="design.html">SEE PRODUCT DESIGN ↗</a></div></div></section>
-<section id="modules"><div class="wrap"><div class="head"><div><div class="kicker">A modular platform</div><h2>Build your configuration.</h2></div><p>One base architecture, with compatible thermal layers and optional utility modules that can be added over time.</p></div><img class="wide" src="assets/cican-modular-platform.svg" alt="CICAN complete modular wearable shelter system concept"><div class="caption"><b>02 / The complete system</b><span>Jacket · trousers · belt · sleeping enclosure · thermal modules · ground layer</span></div><div class="tiles"><article class="tile"><small>THERMAL MODULES</small><h3>Summer · All-Season · Expedition</h3><p>Interchangeable insulation options. Final thermal ratings require independent testing.</p></article><article class="tile"><small>GROUND COMFORT</small><h3>CICAN INFLATE</h3><p>A proposed detachable inflatable cushion combined with waterproof ground protection and thermal insulation.</p></article><article class="tile"><small>PRACTICAL ADD-ONS</small><h3>Utility · Carry · Repair</h3><p>Modular belt pouches, replaceable components and a compact carry system.</p></article></div></div></section>
-<section id="relief"><div class="wrap"><div class="head"><div><div class="kicker">Optional accessory</div><h2>CICAN RELIEF.</h2></div><p>Portable urination products for men and women may be carried in a dedicated, washable utility pouch. We will select and test suitable existing products before deciding whether a custom solution is needed.</p></div><img class="wide" src="assets/cican-relief-accessory.svg" alt="CICAN RELIEF optional accessory concept for men's and women's portable urination devices"><div class="caption"><b>03 / Optional convenience</b><span>Concept presentation · third-party devices are not included or endorsed</span></div></div></section>
-<section id="founder"><div class="wrap split"><div><div class="kicker">The founder</div><h2 style="font-size:clamp(2rem,5vw,3.5rem);line-height:.95;letter-spacing:-.07em">CICAN GEORGE ALIN</h2></div><div><p style="color:var(--muted);font-size:.9rem">CICAN began with a simple question: why should a short outdoor adventure require so much separate equipment? The goal is to create a wearable shelter that helps people stay outdoors, respond to changing conditions and move on when they are ready.</p></div></div></section>
-<div class="wrap" style="padding:42px 0 58px"><div class="banner"><div><div class="kicker" style="color:#d5e66c">CICAN · In development</div><h2>ONE SYSTEM.<br>MORE FREEDOM.</h2><p>Wear your shelter. Transform when you need it. Return to your journey when you're ready.</p></div><a class="btn" href="https://github.com/CicanGeorgeAlin/cican-outdoor">FOLLOW THE PROJECT ↗</a></div></div>
-</main><footer class="wrap"><b>CICAN GEORGE ALIN</b><span>Independent product concept · Dublin, Ireland · © <span id="year"></span></span></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>
+<section class="hero wrap"><div class="hero-line"><div><div class="eyebrow">The wearable shelter system</div><h1>WEAR.<br>SLEEP.<br>MOVE.</h1></div><p>One modular outdoor system. Designed to transform with you — from a wearable suit into a place to rest, then back on your feet.</p></div></section>
+<section class="wrap" id="gallery" aria-label="CICAN product gallery"><div class="gallery">
+<figure class="photo" data-index="0"><img src="file_00000000d384924395ac70bdbd4b9aa8.png" alt="CICAN wearable shelter system transformation concept" loading="eager"><button type="button">VIEW LARGE ↗</button><figcaption>01 / The transformation <span>Wear → convert → sleep</span></figcaption></figure>
+<figure class="photo" data-index="1"><img src="file_00000000f06491f4b59a3249399ff47f.png" alt="CICAN modular outdoor suit and sleeping configuration" loading="lazy"><button type="button">VIEW LARGE ↗</button><figcaption>02 / The complete system <span>One connected platform</span></figcaption></figure>
+<figure class="photo" data-index="2"><img src="file_00000000f44491f4988aa70f604528e9.png" alt="CICAN jacket, trousers, belt, thermal layers and ground cushion" loading="lazy"><button type="button">VIEW LARGE ↗</button><figcaption>03 / Modular components <span>Build your configuration</span></figcaption></figure>
+<figure class="photo" id="relief" data-index="3"><img src="file_00000000520491f4b49ec9d70e8d33f8.png" alt="CICAN RELIEF optional accessory concept" loading="lazy"><button type="button">VIEW LARGE ↗</button><figcaption>04 / CICAN RELIEF <span>Optional comfort accessory</span></figcaption></figure>
+<figure class="photo" data-index="4"><img src="file_0000000092ec91f496fb2aae1c7ae942.png" alt="CICAN RELIEF men's and women's portable accessory options" loading="lazy"><button type="button">VIEW LARGE ↗</button><figcaption>05 / Designed for everyone <span>Men's and women's options</span></figcaption></figure>
+</div></section>
+<section class="statement wrap"><p>ONE SYSTEM.<br><em>MORE FREEDOM.</em></p></section>
+</main>
+<footer class="wrap footer"><strong>CICAN GEORGE ALIN</strong><span>Independent product concept · In development</span></footer>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Expanded product image">
+<button class="close" id="close" aria-label="Close image viewer">×</button><button class="prev" id="prev" aria-label="Previous image">‹</button><img id="largeImage" alt=""><button class="next" id="next" aria-label="Next image">›</button><div class="viewer-count" id="count"></div>
+</div>
+<script>
+(()=>{
+const cards=[...document.querySelectorAll('.photo')],viewer=document.getElementById('viewer'),large=document.getElementById('largeImage'),count=document.getElementById('count');
+let current=0,previousFocus=null;
+function show(i){current=(i+cards.length)%cards.length;const img=cards[current].querySelector('img');large.src=img.src;large.alt=img.alt;count.textContent=(current+1)+' / '+cards.length}
+function open(i){previousFocus=document.activeElement;show(i);viewer.classList.add('open');document.body.style.overflow='hidden';document.getElementById('close').focus()}
+function close(){viewer.classList.remove('open');document.body.style.overflow='';large.removeAttribute('src');if(previousFocus)previousFocus.focus()}
+cards.forEach((card,i)=>{card.addEventListener('click',()=>open(i));card.querySelector('button').addEventListener('click',e=>{e.stopPropagation();open(i)})});
+document.getElementById('close').addEventListener('click',close);
+document.getElementById('prev').addEventListener('click',()=>show(current-1));
+document.getElementById('next').addEventListener('click',()=>show(current+1));
+viewer.addEventListener('click',e=>{if(e.target===viewer)close()});
+document.addEventListener('keydown',e=>{if(!viewer.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1)});
+})();
+</script>
+</body></html>
