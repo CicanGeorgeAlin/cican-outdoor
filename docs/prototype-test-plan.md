@@ -72,19 +72,32 @@ Test the air-cushion module independently before integration:
 
 Do not assign an R-value or cold-weather rating until tested. A thin inflatable layer may cushion the body but may not provide enough thermal insulation on its own.
 
-## Prototype gate 6 — CICAN RELIEF MODULE
+## Prototype gate 6 — CICAN RELIEF (optional unisex urination accessory)
 
-Treat as a separate optional research stream:
-- User needs and accessibility research.
-- Interface fit and secure positioning.
-- Leak containment under movement and sleeping pressure.
-- Backflow prevention and secure closure.
-- Odour containment and hygienic cleaning.
-- Replaceable contact parts.
-- No transfer of waste or moisture into insulation or garment fabric.
-- Clear disposal and cleaning instructions.
+Test the two interchangeable interfaces on the same shared collection platform.
 
-Do not launch this feature without specialist hygiene review and repeatable leakage/cleaning tests.
+**Men's interface**
+- Fit, positioning and seal during reclined use.
+- Hose routing, kinking and connection security.
+- Leakage and backflow during changes of position.
+
+**Women's interface**
+- Fit across a range of anatomies and body shapes.
+- Seal performance while reclined and lying on the back and side.
+- Leakage during small movements and changes of sleeping position.
+- Comfort, pressure distribution and ease of positioning from inside the enclosure.
+
+**Shared collection platform**
+- Container capacity, fill indication, secure cap and controlled venting.
+- One-way flow control/backflow prevention.
+- Leak containment under compression and movement.
+- Odour containment and cleaning validation.
+- Detachable, washable and replaceable contact components and hose.
+- No transfer of moisture or waste to garment fabric, insulation or sleeping surfaces.
+- Protected access, safe removal and clear disposal instructions.
+- Confirm that the system never obstructs emergency exit.
+
+The first version is for urination only. Do not claim hands-free use, leak-proof operation or reliable use while lying down until repeated user trials support those claims. Obtain specialist hygiene and product-safety review before launch.
 
 ## Prototype gate 7 — durability and repair
 
