@@ -22,14 +22,14 @@ h1{font-size:clamp(28px,5vw,54px);line-height:1.02;letter-spacing:-.055em;margin
 .tile.featured{grid-column:1/-1}
 .zoom{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:#101510e8;color:#fff;display:grid;place-items:center;font-size:24px;line-height:1}
 .tile:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
-footer{border-top:1px solid var(--line);padding:22px 16px 28px;text-align:center;color:var(--muted);font-size:11px;line-height:1.7}
+.hero-feature{gap:12px}.hero-image{width:100%;border-radius:0;overflow:hidden}.hero-image img{width:100%;max-height:760px;object-fit:contain;background:#fff}.closing{margin:8px auto 34px;padding:28px 18px;text-align:center;border-top:1px solid var(--line);width:min(900px,calc(100% - 36px))}.closing h2{font-size:clamp(21px,3vw,30px);margin:0 0 7px}.closing p{color:var(--muted);font-size:13px;margin:0 0 17px}.closing a{display:inline-block;color:var(--olive);font-size:11px;font-weight:900;letter-spacing:.13em;text-decoration:none;border:1px solid var(--olive);padding:12px 17px;border-radius:3px}.closing a:hover{background:var(--olive);color:#fff}footer{border-top:1px solid var(--line);padding:22px 16px 28px;text-align:center;color:var(--muted);font-size:11px;line-height:1.7}
 footer strong{display:block;color:var(--ink);letter-spacing:.16em;font-size:12px;margin-bottom:5px}
 .viewer{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.97);display:none;align-items:center;justify-content:center;padding:58px 12px 38px}
 .viewer.open{display:flex}.viewer img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 .close,.prev,.next{position:absolute;z-index:2;border:0;border-radius:50%;width:44px;height:44px;background:#fff;color:#111;font-size:28px;display:grid;place-items:center;cursor:pointer}
 .close{right:12px;top:10px}.prev{left:10px;top:50%;transform:translateY(-50%)}.next{right:10px;top:50%;transform:translateY(-50%)}
 .counter{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:.15em}
-@media(max-width:700px){header{height:58px}.intro{margin:22px auto 16px}.intro p{font-size:13px}.showcase{padding:0 9px 24px;gap:34px}.feature-block{gap:12px}.relief-grid{grid-template-columns:1fr;gap:10px}.tile.featured{grid-column:auto}.zoom{width:36px;height:36px;right:8px;bottom:8px}.viewer{padding:58px 4px 38px}.prev{left:4px}.next{right:4px}}
+@media(max-width:700px){header{height:58px}.intro{margin:22px auto 16px}.intro p{font-size:13px}.showcase{padding:0 9px 24px;gap:34px}.hero-image img{max-height:none}.closing{margin-bottom:24px;padding:24px 12px}.feature-block{gap:12px}.relief-grid{grid-template-columns:1fr;gap:10px}.tile.featured{grid-column:auto}.zoom{width:36px;height:36px;right:8px;bottom:8px}.viewer{padding:58px 4px 38px}.prev{left:4px}.next{right:4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
 <body>
@@ -38,13 +38,13 @@ footer strong{display:block;color:var(--ink);letter-spacing:.16em;font-size:12px
 <section class="intro">
 <div class="kicker">CICAN GEORGE ALIN PRESENTS</div>
 <h1>THE WEARABLE SHELTER SYSTEM</h1>
-<p class="lead">Wear it. Unzip it. Rest. Zip it back and keep moving.</p>
-<p class="sublead">A modular outdoor clothing concept designed to transform from a wearable suit into a full-body shelter — without changing out of your clothes.</p>
+<p class="lead">Wear. Sleep. Move. One system. More freedom.</p>
+<p class="sublead">A modular outdoor concept designed to transform from wearable clothing into a full-body shelter.</p>
 </section>
 <main class="showcase" aria-label="CICAN product showcase">
-<section class="feature-block">
+<section class="feature-block hero-feature">
+<button class="tile featured hero-image" type="button" data-i="0" aria-label="Enlarge wearable shelter system"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000d384924395ac70bdbd4b9aa8.png" alt="CICAN wearable shelter system showing wear, conversion and sleep modes" fetchpriority="high" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
 <div class="section-copy"><span>01 / THE IDEA</span><h2>One system. More freedom.</h2><p>When you need to stop, your clothing is designed to transform into a place to rest. When you're ready to move, it converts back into wearable gear.</p></div>
-<button class="tile featured" type="button" data-i="0" aria-label="Enlarge wearable shelter system"><img src="https://raw.githubusercontent.com/CicanGeorgeAlin/cican-outdoor/main/file_00000000d384924395ac70bdbd4b9aa8.png" alt="CICAN wearable shelter system showing wear, conversion and sleep modes" fetchpriority="high" decoding="async"><span class="zoom" aria-hidden="true">⤢</span></button>
 </section>
 <section class="feature-block">
 <div class="section-copy"><span>02 / THE PLATFORM</span><h2>Modular by design.</h2><p>Jacket, trousers, utility belt and interchangeable thermal layers are imagined as parts of one connected system. Adapt the configuration to your outing.</p></div>
@@ -61,6 +61,11 @@ footer strong{display:block;color:var(--ink);letter-spacing:.16em;font-size:12px
 <p class="caption">Concept illustrations. Design, usability, hygiene, materials and performance remain subject to prototype development and testing.</p>
 </section>
 </main>
+<section class="closing">
+<h2>Ready to see the idea take shape?</h2>
+<p>CICAN is an independent product concept in development.</p>
+<a href="https://github.com/CicanGeorgeAlin/cican-outdoor" target="_blank" rel="noopener">FOLLOW THE PROJECT ON GITHUB ↗</a>
+</section>
 <footer><strong>CICAN GEORGE ALIN</strong>© 2026 CICAN GEORGE ALIN. All rights reserved.<br>Original project concept, visual presentation and website content. Product images are concept illustrations; final design, construction and performance remain under development.</footer>
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Expanded product image">
 <button class="close" id="close" aria-label="Close">×</button><button class="prev" id="prev" aria-label="Previous image">‹</button><img id="full" alt=""><button class="next" id="next" aria-label="Next image">›</button><div class="counter" id="counter"></div>
