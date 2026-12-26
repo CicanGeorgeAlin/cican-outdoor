@@ -72,33 +72,20 @@ Test the air-cushion module independently before integration:
 
 Do not assign an R-value or cold-weather rating until tested. A thin inflatable layer may cushion the body but may not provide enough thermal insulation on its own.
 
-## Prototype gate 6 — CICAN RELIEF (optional unisex urination accessory)
+## Prototype gate 6 — CICAN RELIEF (optional accessory; market devices first)
 
-Test the two interchangeable interfaces on the same shared collection platform.
+The first prototype should use commercially available, unmodified devices rather than a newly invented urine collection device.
 
-**Men's interface**
-- Fit, positioning and seal during reclined use.
-- Hose routing, kinking and connection security.
-- Leakage and backflow during changes of position.
+- Select a female reference product whose manufacturer explicitly describes the intended use position; an Irish retailer currently lists the Uribag as suitable for lying, seated and standing use. Independently test the exact model in the CICAN context.
+- Select a male portable urinal with a secure closure and suitable inlet; test it in reclined and lying positions.
+- Verify each device's own instructions, capacity, cleaning, emptying and storage requirements.
+- Test the CICAN pouch for retention, access, pressure points, clean/used separation and accidental opening.
+- Test leakage and spillage during controlled position changes using safe test fluid; keep all test liquid away from garment insulation.
+- Confirm the accessory can be removed and stowed without opening the main weather shell where the selected device's intended use permits.
+- Do not modify third-party devices or connect improvised hoses/valves.
+- If market devices cannot meet the user need, commission a separate specialist design and safety review before custom development.
 
-**Women's interface**
-- Fit across a range of anatomies and body shapes.
-- Seal performance while reclined and lying on the back and side.
-- Leakage during small movements and changes of sleeping position.
-- Comfort, pressure distribution and ease of positioning from inside the enclosure.
-
-**Shared collection platform**
-- Container capacity, fill indication, secure cap and controlled venting.
-- One-way flow control/backflow prevention.
-- Leak containment under compression and movement.
-- Odour containment and cleaning validation.
-- Detachable, washable and replaceable contact components and hose.
-- No transfer of moisture or waste to garment fabric, insulation or sleeping surfaces.
-- Protected access, safe removal and clear disposal instructions.
-- Confirm that the system never obstructs emergency exit.
-
-The first version is for urination only. Do not claim hands-free use, leak-proof operation or reliable use while lying down until repeated user trials support those claims. Obtain specialist hygiene and product-safety review before launch.
-
+Do not claim leak-proof, hands-free or reliable use inside the sleeping enclosure until repeated tests of the exact device-plus-CICAN configuration support those claims. The accessory must never obstruct emergency exit.
 ## Prototype gate 7 — durability and repair
 
 - Repeated zipper and connector cycles.
