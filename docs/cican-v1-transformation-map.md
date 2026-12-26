@@ -120,6 +120,20 @@ This mode is intended to support a quicker transition from rest to movement. It 
 
 These questions require paper layouts, textile samples and user trials before the design is frozen.
 
+
+## 4B. CICAN LIFESEED — standard end-of-life memorial feature
+
+CICAN LIFESEED is a required feature across CICAN outdoor suit designs, including V1. It is not part of the wear-to-sleep transformation sequence and must not interfere with ordinary use.
+
+- Provide a discreet, protected and removable seed capsule / memorial component in a dedicated garment location.
+- Keep it separate from insulation, weather membranes, sleeping surfaces and ordinary utility storage.
+- The capsule must remain secure during walking, transformation, sleeping, washing and normal garment handling. Its exact position and retention method require design review.
+- At end of life, it is intended to be removed for an approved memorial planting or burial process. Do not assume seeds can be planted directly with human remains or that germination is guaranteed.
+- Species, seed provenance and planting method must be approved for the actual site and checked for ecological suitability and burial-ground rules.
+- No loose seeds inside insulation or throughout the suit.
+
+The LIFESEED location must be shown on future garment-zone drawings, but its final construction is a separate engineering and ecological workstream. No biodegradability, burial suitability or tree-growth claim is approved without evidence.
+
 ## 4. Proposed garment zones to map on a technical drawing
 
 A designer should create front, back, left, right and inside views and identify:
