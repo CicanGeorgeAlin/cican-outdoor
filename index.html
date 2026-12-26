@@ -116,10 +116,11 @@
     <h2>Concept documented. Research comes next.</h2>
     <p>CICAN is an independent personal product-development project. Engineering, prototyping, safety assessment and performance validation remain ahead. No finished product is currently offered for sale.</p>
   </section>
-  <section class="closing">
-    <h2>Follow the journey.</h2>
-    <p>See how the CICAN Wearable Shelter System develops from concept towards a working prototype.</p>
-    <a href="https://github.com/CicanGeorgeAlin/cican-outdoor" target="_blank" rel="noopener noreferrer">PROJECT UPDATES</a>
+  <section class="closing" id="contact">
+    <h2>Contact CICAN.</h2>
+    <p>Questions, feedback or interest in the project? Get in touch directly.</p>
+    <p><a href="mailto:george.cica@gmail.com">EMAIL CICAN</a></p>
+    <p><a href="tel:+353984872112">CALL +353 98 487 2112</a></p>
   </section>
   <footer><strong>CICAN GEORGE ALIN</strong>© 2026 CICAN GEORGE ALIN. All rights reserved.<br>Concept-stage project presentation. Illustrations are not photographs of a prototype. No product is currently offered for sale.</footer>
   <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Expanded concept illustration">
@@ -148,12 +149,6 @@
       }
       openButton.addEventListener('click', openViewer);
       document.querySelectorAll('.gallery-image').forEach(button => button.addEventListener('click', () => { previousFocus = document.activeElement; const img = button.querySelector('img'); expanded.src = img.src; expanded.alt = img.alt; viewer.classList.add('open'); document.body.style.overflow = 'hidden'; closeButton.focus(); }));
-      document.querySelectorAll('.gallery-image').forEach(button => button.addEventListener('click', () => {
-        previousFocus = document.activeElement;
-        const img = button.querySelector('img');
-        expanded.src = img.src; expanded.alt = img.alt;
-        viewer.classList.add('open'); document.body.style.overflow = 'hidden'; closeButton.focus();
-      }));
       closeButton.addEventListener('click', closeViewer);
       viewer.addEventListener('click', event => {
         if (event.target === viewer) closeViewer();
