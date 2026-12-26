@@ -172,3 +172,14 @@ For the current V1 order of work, follow [the V1 Product Requirements Specificat
 11. Only then create final commercial product photography, claims and launch materials.
 
 **Frozen design principle:** One modular suit. One coordinated transformation. A wearable shelter when needed. A wearable outdoor suit when moving. Modular warmth, ground cushioning and practical accessories — without sacrificing mobility, safety or repairability.
+
+
+## 12. CICAN LIFESEED — standard end-of-life memorial feature
+
+**Every CICAN outdoor suit is to include CICAN LIFESEED as a standard integrated feature.** It is a discreet, protected, removable seed capsule or equivalent memorial component, incorporated into the garment and kept separate from insulation, weather membranes and sleeping surfaces.
+
+The intent is to allow the capsule to be used in an approved memorial planting or burial process at end of life, with locally appropriate native species and verified seed provenance. It must not compromise normal garment performance, safety, cleaning or repair.
+
+This is a memorial concept, not a promise that a tree will grow directly from human remains. Seed viability, storage conditions, species selection, burial-ground permissions, environmental impact and the planting process all require validation. If direct planting at the burial site is unsuitable, an approved separate memorial planting or seedling may be used. Do not claim that the garment itself is biodegradable or burial-approved unless the complete material system and process have been independently assessed.
+
+**CICAN LIFESEED principle:** Return to nature. Leave something growing.
